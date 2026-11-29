@@ -1,0 +1,1601 @@
+split,class,file,source
+train,Mild,Mild_0000.jpg,raw_mri\MildDemented\aug_0_24 (6).jpg
+train,Mild,Mild_0001.jpg,raw_mri\MildDemented\aug_2_9 (23).jpg
+train,Mild,Mild_0002.jpg,raw_mri\MildDemented\aug_0_24 (10).jpg
+train,Mild,Mild_0003.jpg,raw_mri\MildDemented\11 (25).jpg
+train,Mild,Mild_0004.jpg,raw_mri\MildDemented\aug_1_24 (13).jpg
+train,Mild,Mild_0005.jpg,raw_mri\MildDemented\aug_1_28 (16).jpg
+train,Mild,Mild_0006.jpg,raw_mri\MildDemented\aug_1_14 (2).jpg
+train,Mild,Mild_0007.jpg,raw_mri\MildDemented\16 (15).jpg
+train,Mild,Mild_0008.jpg,raw_mri\MildDemented\aug_0_24 (9).jpg
+train,Mild,Mild_0009.jpg,raw_mri\MildDemented\aug_0_4 (17).jpg
+train,Mild,Mild_0010.jpg,raw_mri\MildDemented\10 (25).jpg
+train,Mild,Mild_0011.jpg,raw_mri\MildDemented\aug_1_26 (17).jpg
+train,Mild,Mild_0012.jpg,raw_mri\MildDemented\aug_0_29.jpg
+train,Mild,Mild_0013.jpg,raw_mri\MildDemented\aug_2_14 (14).jpg
+train,Mild,Mild_0014.jpg,raw_mri\MildDemented\aug_0_7 (26).jpg
+train,Mild,Mild_0015.jpg,raw_mri\MildDemented\5 (10).jpg
+train,Mild,Mild_0016.jpg,raw_mri\MildDemented\aug_2_23 (9).jpg
+train,Mild,Mild_0017.jpg,raw_mri\MildDemented\aug_2_13 (17).jpg
+train,Mild,Mild_0018.jpg,raw_mri\MildDemented\aug_2_23 (7).jpg
+train,Mild,Mild_0019.jpg,raw_mri\MildDemented\aug_1_1 (21).jpg
+train,Mild,Mild_0020.jpg,raw_mri\MildDemented\aug_1_15 (25).jpg
+train,Mild,Mild_0021.jpg,raw_mri\MildDemented\aug_1_19 (10).jpg
+train,Mild,Mild_0022.jpg,raw_mri\MildDemented\aug_0_32 (11).jpg
+train,Mild,Mild_0023.jpg,raw_mri\MildDemented\aug_2_16 (13).jpg
+train,Mild,Mild_0024.jpg,raw_mri\MildDemented\aug_1_14 (20).jpg
+train,Mild,Mild_0025.jpg,raw_mri\MildDemented\22 (12).jpg
+train,Mild,Mild_0026.jpg,raw_mri\MildDemented\aug_0_1 (21).jpg
+train,Mild,Mild_0027.jpg,raw_mri\MildDemented\aug_2_18 (8).jpg
+train,Mild,Mild_0028.jpg,raw_mri\MildDemented\7 (5).jpg
+train,Mild,Mild_0029.jpg,raw_mri\MildDemented\aug_1_19 (13).jpg
+train,Mild,Mild_0030.jpg,raw_mri\MildDemented\aug_2_1 (9).jpg
+train,Mild,Mild_0031.jpg,raw_mri\MildDemented\aug_2_24 (9).jpg
+train,Mild,Mild_0032.jpg,raw_mri\MildDemented\21 (20).jpg
+train,Mild,Mild_0033.jpg,raw_mri\MildDemented\7 (23).jpg
+train,Mild,Mild_0034.jpg,raw_mri\MildDemented\26 (9).jpg
+train,Mild,Mild_0035.jpg,raw_mri\MildDemented\aug_2_30 (3).jpg
+train,Mild,Mild_0036.jpg,raw_mri\MildDemented\aug_0_25 (5).jpg
+train,Mild,Mild_0037.jpg,raw_mri\MildDemented\aug_0_13 (10).jpg
+train,Mild,Mild_0038.jpg,raw_mri\MildDemented\aug_1_31 (11).jpg
+train,Mild,Mild_0039.jpg,raw_mri\MildDemented\aug_1_2 (17).jpg
+train,Mild,Mild_0040.jpg,raw_mri\MildDemented\aug_0_1 (6).jpg
+train,Mild,Mild_0041.jpg,raw_mri\MildDemented\11 (18).jpg
+train,Mild,Mild_0042.jpg,raw_mri\MildDemented\aug_2_1.jpg
+train,Mild,Mild_0043.jpg,raw_mri\MildDemented\aug_2_29 (24).jpg
+train,Mild,Mild_0044.jpg,raw_mri\MildDemented\aug_1_2 (2).jpg
+train,Mild,Mild_0045.jpg,raw_mri\MildDemented\aug_0_13 (6).jpg
+train,Mild,Mild_0046.jpg,raw_mri\MildDemented\aug_0_14 (21).jpg
+train,Mild,Mild_0047.jpg,raw_mri\MildDemented\aug_0_6 (14).jpg
+train,Mild,Mild_0048.jpg,raw_mri\MildDemented\aug_2_22 (6).jpg
+train,Mild,Mild_0049.jpg,raw_mri\MildDemented\2 (20).jpg
+train,Mild,Mild_0050.jpg,raw_mri\MildDemented\aug_0_16 (7).jpg
+train,Mild,Mild_0051.jpg,raw_mri\MildDemented\aug_1_5 (7).jpg
+train,Mild,Mild_0052.jpg,raw_mri\MildDemented\aug_0_7 (19).jpg
+train,Mild,Mild_0053.jpg,raw_mri\MildDemented\6 (12).jpg
+train,Mild,Mild_0054.jpg,raw_mri\MildDemented\12 (20).jpg
+train,Mild,Mild_0055.jpg,raw_mri\MildDemented\7 (22).jpg
+train,Mild,Mild_0056.jpg,raw_mri\MildDemented\29.jpg
+train,Mild,Mild_0057.jpg,raw_mri\MildDemented\aug_0_11 (3).jpg
+train,Mild,Mild_0058.jpg,raw_mri\MildDemented\aug_1_10 (16).jpg
+train,Mild,Mild_0059.jpg,raw_mri\MildDemented\aug_2_7 (8).jpg
+train,Mild,Mild_0060.jpg,raw_mri\MildDemented\aug_2_16 (18).jpg
+train,Mild,Mild_0061.jpg,raw_mri\MildDemented\aug_1_19 (28).jpg
+train,Mild,Mild_0062.jpg,raw_mri\MildDemented\aug_0_4 (4).jpg
+train,Mild,Mild_0063.jpg,raw_mri\MildDemented\6 (22).jpg
+train,Mild,Mild_0064.jpg,raw_mri\MildDemented\aug_0_9 (24).jpg
+train,Mild,Mild_0065.jpg,raw_mri\MildDemented\aug_1_3 (11).jpg
+train,Mild,Mild_0066.jpg,raw_mri\MildDemented\aug_0_16 (17).jpg
+train,Mild,Mild_0067.jpg,raw_mri\MildDemented\aug_2_16 (19).jpg
+train,Mild,Mild_0068.jpg,raw_mri\MildDemented\aug_0_11.jpg
+train,Mild,Mild_0069.jpg,raw_mri\MildDemented\3 (13).jpg
+train,Mild,Mild_0070.jpg,raw_mri\MildDemented\aug_0_31 (18).jpg
+train,Mild,Mild_0071.jpg,raw_mri\MildDemented\aug_2_19 (25).jpg
+train,Mild,Mild_0072.jpg,raw_mri\MildDemented\aug_1_22 (20).jpg
+train,Mild,Mild_0073.jpg,raw_mri\MildDemented\aug_1_16 (10).jpg
+train,Mild,Mild_0074.jpg,raw_mri\MildDemented\aug_1_7 (20).jpg
+train,Mild,Mild_0075.jpg,raw_mri\MildDemented\aug_0_29 (3).jpg
+train,Mild,Mild_0076.jpg,raw_mri\MildDemented\aug_1_16 (16).jpg
+train,Mild,Mild_0077.jpg,raw_mri\MildDemented\aug_2_24 (19).jpg
+train,Mild,Mild_0078.jpg,raw_mri\MildDemented\aug_0_5 (25).jpg
+train,Mild,Mild_0079.jpg,raw_mri\MildDemented\aug_0_12 (24).jpg
+train,Mild,Mild_0080.jpg,raw_mri\MildDemented\aug_2_11.jpg
+train,Mild,Mild_0081.jpg,raw_mri\MildDemented\aug_2_21 (5).jpg
+train,Mild,Mild_0082.jpg,raw_mri\MildDemented\aug_2_11 (11).jpg
+train,Mild,Mild_0083.jpg,raw_mri\MildDemented\2 (9).jpg
+train,Mild,Mild_0084.jpg,raw_mri\MildDemented\aug_0_20 (24).jpg
+train,Mild,Mild_0085.jpg,raw_mri\MildDemented\aug_2_5 (10).jpg
+train,Mild,Mild_0086.jpg,raw_mri\MildDemented\aug_1_13 (12).jpg
+train,Mild,Mild_0087.jpg,raw_mri\MildDemented\aug_1_20 (23).jpg
+train,Mild,Mild_0088.jpg,raw_mri\MildDemented\31 (21).jpg
+train,Mild,Mild_0089.jpg,raw_mri\MildDemented\aug_1_32 (18).jpg
+train,Mild,Mild_0090.jpg,raw_mri\MildDemented\27 (3).jpg
+train,Mild,Mild_0091.jpg,raw_mri\MildDemented\aug_1_26 (15).jpg
+train,Mild,Mild_0092.jpg,raw_mri\MildDemented\aug_0_18 (12).jpg
+train,Mild,Mild_0093.jpg,raw_mri\MildDemented\aug_0_1 (27).jpg
+train,Mild,Mild_0094.jpg,raw_mri\MildDemented\aug_1_30 (6).jpg
+train,Mild,Mild_0095.jpg,raw_mri\MildDemented\27 (17).jpg
+train,Mild,Mild_0096.jpg,raw_mri\MildDemented\aug_1_18 (12).jpg
+train,Mild,Mild_0097.jpg,raw_mri\MildDemented\4 (14).jpg
+train,Mild,Mild_0098.jpg,raw_mri\MildDemented\aug_0_22 (25).jpg
+train,Mild,Mild_0099.jpg,raw_mri\MildDemented\aug_0_31 (4).jpg
+train,Mild,Mild_0100.jpg,raw_mri\MildDemented\aug_0_29 (11).jpg
+train,Mild,Mild_0101.jpg,raw_mri\MildDemented\aug_0_2 (21).jpg
+train,Mild,Mild_0102.jpg,raw_mri\MildDemented\aug_0_26.jpg
+train,Mild,Mild_0103.jpg,raw_mri\MildDemented\aug_0_9 (3).jpg
+train,Mild,Mild_0104.jpg,raw_mri\MildDemented\1 (10).jpg
+train,Mild,Mild_0105.jpg,raw_mri\MildDemented\aug_0_32 (2).jpg
+train,Mild,Mild_0106.jpg,raw_mri\MildDemented\aug_2_6 (24).jpg
+train,Mild,Mild_0107.jpg,raw_mri\MildDemented\aug_1_32 (6).jpg
+train,Mild,Mild_0108.jpg,raw_mri\MildDemented\32 (23).jpg
+train,Mild,Mild_0109.jpg,raw_mri\MildDemented\aug_0_21 (5).jpg
+train,Mild,Mild_0110.jpg,raw_mri\MildDemented\aug_1_28 (6).jpg
+train,Mild,Mild_0111.jpg,raw_mri\MildDemented\21 (9).jpg
+train,Mild,Mild_0112.jpg,raw_mri\MildDemented\aug_1_27.jpg
+train,Mild,Mild_0113.jpg,raw_mri\MildDemented\aug_2_27 (16).jpg
+train,Mild,Mild_0114.jpg,raw_mri\MildDemented\20 (16).jpg
+train,Mild,Mild_0115.jpg,raw_mri\MildDemented\aug_1_26 (13).jpg
+train,Mild,Mild_0116.jpg,raw_mri\MildDemented\aug_1_27 (16).jpg
+train,Mild,Mild_0117.jpg,raw_mri\MildDemented\aug_1_18 (21).jpg
+train,Mild,Mild_0118.jpg,raw_mri\MildDemented\aug_0_30 (26).jpg
+train,Mild,Mild_0119.jpg,raw_mri\MildDemented\aug_2_32 (22).jpg
+train,Mild,Mild_0120.jpg,raw_mri\MildDemented\aug_2_9 (10).jpg
+train,Mild,Mild_0121.jpg,raw_mri\MildDemented\5 (22).jpg
+train,Mild,Mild_0122.jpg,raw_mri\MildDemented\aug_2_25 (8).jpg
+train,Mild,Mild_0123.jpg,raw_mri\MildDemented\aug_0_17 (25).jpg
+train,Mild,Mild_0124.jpg,raw_mri\MildDemented\10.jpg
+train,Mild,Mild_0125.jpg,raw_mri\MildDemented\aug_1_10 (28).jpg
+train,Mild,Mild_0126.jpg,raw_mri\MildDemented\aug_2_3 (19).jpg
+train,Mild,Mild_0127.jpg,raw_mri\MildDemented\aug_1_7 (21).jpg
+train,Mild,Mild_0128.jpg,raw_mri\MildDemented\aug_2_20 (20).jpg
+train,Mild,Mild_0129.jpg,raw_mri\MildDemented\aug_0_10 (19).jpg
+train,Mild,Mild_0130.jpg,raw_mri\MildDemented\aug_0_28 (16).jpg
+train,Mild,Mild_0131.jpg,raw_mri\MildDemented\aug_1_28 (14).jpg
+train,Mild,Mild_0132.jpg,raw_mri\MildDemented\aug_1_26 (8).jpg
+train,Mild,Mild_0133.jpg,raw_mri\MildDemented\aug_0_3 (28).jpg
+train,Mild,Mild_0134.jpg,raw_mri\MildDemented\32 (2).jpg
+train,Mild,Mild_0135.jpg,raw_mri\MildDemented\aug_0_5 (18).jpg
+train,Mild,Mild_0136.jpg,raw_mri\MildDemented\aug_1_17 (26).jpg
+train,Mild,Mild_0137.jpg,raw_mri\MildDemented\aug_1_23 (11).jpg
+train,Mild,Mild_0138.jpg,raw_mri\MildDemented\16 (27).jpg
+train,Mild,Mild_0139.jpg,raw_mri\MildDemented\aug_1_10 (4).jpg
+train,Mild,Mild_0140.jpg,raw_mri\MildDemented\aug_1_11 (16).jpg
+train,Mild,Mild_0141.jpg,raw_mri\MildDemented\aug_2_14 (8).jpg
+train,Mild,Mild_0142.jpg,raw_mri\MildDemented\aug_1_19 (5).jpg
+train,Mild,Mild_0143.jpg,raw_mri\MildDemented\aug_0_7 (6).jpg
+train,Mild,Mild_0144.jpg,raw_mri\MildDemented\aug_0_15 (7).jpg
+train,Mild,Mild_0145.jpg,raw_mri\MildDemented\aug_2_9 (12).jpg
+train,Mild,Mild_0146.jpg,raw_mri\MildDemented\aug_0_31 (14).jpg
+train,Mild,Mild_0147.jpg,raw_mri\MildDemented\aug_0_21 (26).jpg
+train,Mild,Mild_0148.jpg,raw_mri\MildDemented\22 (24).jpg
+train,Mild,Mild_0149.jpg,raw_mri\MildDemented\aug_1_23 (10).jpg
+train,Mild,Mild_0150.jpg,raw_mri\MildDemented\21 (11).jpg
+train,Mild,Mild_0151.jpg,raw_mri\MildDemented\21 (13).jpg
+train,Mild,Mild_0152.jpg,raw_mri\MildDemented\aug_1_14 (12).jpg
+train,Mild,Mild_0153.jpg,raw_mri\MildDemented\16 (28).jpg
+train,Mild,Mild_0154.jpg,raw_mri\MildDemented\aug_1_1 (15).jpg
+train,Mild,Mild_0155.jpg,raw_mri\MildDemented\29 (20).jpg
+train,Mild,Mild_0156.jpg,raw_mri\MildDemented\aug_0_28 (6).jpg
+train,Mild,Mild_0157.jpg,raw_mri\MildDemented\aug_1_12 (16).jpg
+train,Mild,Mild_0158.jpg,raw_mri\MildDemented\aug_2_27 (27).jpg
+train,Mild,Mild_0159.jpg,raw_mri\MildDemented\aug_0_22 (10).jpg
+train,Mild,Mild_0160.jpg,raw_mri\MildDemented\aug_2_20 (15).jpg
+train,Mild,Mild_0161.jpg,raw_mri\MildDemented\aug_2_19 (6).jpg
+train,Mild,Mild_0162.jpg,raw_mri\MildDemented\aug_0_2 (13).jpg
+train,Mild,Mild_0163.jpg,raw_mri\MildDemented\aug_0_24 (20).jpg
+train,Mild,Mild_0164.jpg,raw_mri\MildDemented\aug_1_20 (25).jpg
+train,Mild,Mild_0165.jpg,raw_mri\MildDemented\aug_2_17 (22).jpg
+train,Mild,Mild_0166.jpg,raw_mri\MildDemented\aug_0_16 (16).jpg
+train,Mild,Mild_0167.jpg,raw_mri\MildDemented\8 (21).jpg
+train,Mild,Mild_0168.jpg,raw_mri\MildDemented\aug_0_28 (20).jpg
+train,Mild,Mild_0169.jpg,raw_mri\MildDemented\11 (8).jpg
+train,Mild,Mild_0170.jpg,raw_mri\MildDemented\aug_1_16 (8).jpg
+train,Mild,Mild_0171.jpg,raw_mri\MildDemented\aug_1_16 (26).jpg
+train,Mild,Mild_0172.jpg,raw_mri\MildDemented\aug_1_21 (4).jpg
+train,Mild,Mild_0173.jpg,raw_mri\MildDemented\aug_1_13 (24).jpg
+train,Mild,Mild_0174.jpg,raw_mri\MildDemented\aug_2_3 (23).jpg
+train,Mild,Mild_0175.jpg,raw_mri\MildDemented\28 (14).jpg
+train,Mild,Mild_0176.jpg,raw_mri\MildDemented\aug_1_10 (7).jpg
+train,Mild,Mild_0177.jpg,raw_mri\MildDemented\1 (27).jpg
+train,Mild,Mild_0178.jpg,raw_mri\MildDemented\29 (2).jpg
+train,Mild,Mild_0179.jpg,raw_mri\MildDemented\aug_0_10 (15).jpg
+train,Mild,Mild_0180.jpg,raw_mri\MildDemented\26 (7).jpg
+train,Mild,Mild_0181.jpg,raw_mri\MildDemented\28 (19).jpg
+train,Mild,Mild_0182.jpg,raw_mri\MildDemented\22 (16).jpg
+train,Mild,Mild_0183.jpg,raw_mri\MildDemented\aug_1_3 (14).jpg
+train,Mild,Mild_0184.jpg,raw_mri\MildDemented\aug_0_17 (10).jpg
+train,Mild,Mild_0185.jpg,raw_mri\MildDemented\aug_2_18 (27).jpg
+train,Mild,Mild_0186.jpg,raw_mri\MildDemented\21 (25).jpg
+train,Mild,Mild_0187.jpg,raw_mri\MildDemented\aug_1_32 (22).jpg
+train,Mild,Mild_0188.jpg,raw_mri\MildDemented\aug_0_12 (11).jpg
+train,Mild,Mild_0189.jpg,raw_mri\MildDemented\6 (5).jpg
+train,Mild,Mild_0190.jpg,raw_mri\MildDemented\25 (3).jpg
+train,Mild,Mild_0191.jpg,raw_mri\MildDemented\aug_0_15 (15).jpg
+train,Mild,Mild_0192.jpg,raw_mri\MildDemented\20 (2).jpg
+train,Mild,Mild_0193.jpg,raw_mri\MildDemented\aug_0_8 (16).jpg
+train,Mild,Mild_0194.jpg,raw_mri\MildDemented\11 (22).jpg
+train,Mild,Mild_0195.jpg,raw_mri\MildDemented\aug_0_24 (15).jpg
+train,Mild,Mild_0196.jpg,raw_mri\MildDemented\22 (18).jpg
+train,Mild,Mild_0197.jpg,raw_mri\MildDemented\aug_2_20 (28).jpg
+train,Mild,Mild_0198.jpg,raw_mri\MildDemented\aug_0_3 (6).jpg
+train,Mild,Mild_0199.jpg,raw_mri\MildDemented\9 (4).jpg
+train,Mild,Mild_0200.jpg,raw_mri\MildDemented\aug_2_6 (9).jpg
+train,Mild,Mild_0201.jpg,raw_mri\MildDemented\aug_0_30 (21).jpg
+train,Mild,Mild_0202.jpg,raw_mri\MildDemented\aug_2_5 (20).jpg
+train,Mild,Mild_0203.jpg,raw_mri\MildDemented\aug_1_3 (5).jpg
+train,Mild,Mild_0204.jpg,raw_mri\MildDemented\4 (10).jpg
+train,Mild,Mild_0205.jpg,raw_mri\MildDemented\aug_1_10 (11).jpg
+train,Mild,Mild_0206.jpg,raw_mri\MildDemented\6 (28).jpg
+train,Mild,Mild_0207.jpg,raw_mri\MildDemented\1 (8).jpg
+train,Mild,Mild_0208.jpg,raw_mri\MildDemented\aug_2_31 (22).jpg
+train,Mild,Mild_0209.jpg,raw_mri\MildDemented\aug_2_1 (26).jpg
+train,Mild,Mild_0210.jpg,raw_mri\MildDemented\aug_0_5 (9).jpg
+train,Mild,Mild_0211.jpg,raw_mri\MildDemented\aug_2_10 (14).jpg
+train,Mild,Mild_0212.jpg,raw_mri\MildDemented\aug_2_6 (8).jpg
+train,Mild,Mild_0213.jpg,raw_mri\MildDemented\15 (26).jpg
+train,Mild,Mild_0214.jpg,raw_mri\MildDemented\aug_0_17 (22).jpg
+train,Mild,Mild_0215.jpg,raw_mri\MildDemented\aug_0_24 (3).jpg
+train,Mild,Mild_0216.jpg,raw_mri\MildDemented\10 (17).jpg
+train,Mild,Mild_0217.jpg,raw_mri\MildDemented\21 (12).jpg
+train,Mild,Mild_0218.jpg,raw_mri\MildDemented\aug_2_17 (7).jpg
+train,Mild,Mild_0219.jpg,raw_mri\MildDemented\23 (6).jpg
+train,Mild,Mild_0220.jpg,raw_mri\MildDemented\aug_0_15 (16).jpg
+train,Mild,Mild_0221.jpg,raw_mri\MildDemented\aug_1_13 (21).jpg
+train,Mild,Mild_0222.jpg,raw_mri\MildDemented\aug_1_19 (12).jpg
+train,Mild,Mild_0223.jpg,raw_mri\MildDemented\aug_0_18 (17).jpg
+train,Mild,Mild_0224.jpg,raw_mri\MildDemented\aug_0_26 (12).jpg
+train,Mild,Mild_0225.jpg,raw_mri\MildDemented\26 (8).jpg
+train,Mild,Mild_0226.jpg,raw_mri\MildDemented\14 (15).jpg
+train,Mild,Mild_0227.jpg,raw_mri\MildDemented\8 (10).jpg
+train,Mild,Mild_0228.jpg,raw_mri\MildDemented\2 (12).jpg
+train,Mild,Mild_0229.jpg,raw_mri\MildDemented\24.jpg
+train,Mild,Mild_0230.jpg,raw_mri\MildDemented\aug_2_8 (7).jpg
+train,Mild,Mild_0231.jpg,raw_mri\MildDemented\aug_1_16 (28).jpg
+train,Mild,Mild_0232.jpg,raw_mri\MildDemented\aug_1_5 (3).jpg
+train,Mild,Mild_0233.jpg,raw_mri\MildDemented\31 (15).jpg
+train,Mild,Mild_0234.jpg,raw_mri\MildDemented\aug_2_10 (12).jpg
+train,Mild,Mild_0235.jpg,raw_mri\MildDemented\5 (3).jpg
+train,Mild,Mild_0236.jpg,raw_mri\MildDemented\aug_2_5 (21).jpg
+train,Mild,Mild_0237.jpg,raw_mri\MildDemented\10 (18).jpg
+train,Mild,Mild_0238.jpg,raw_mri\MildDemented\aug_1_7 (6).jpg
+train,Mild,Mild_0239.jpg,raw_mri\MildDemented\aug_0_32 (5).jpg
+train,Mild,Mild_0240.jpg,raw_mri\MildDemented\aug_0_7 (11).jpg
+train,Mild,Mild_0241.jpg,raw_mri\MildDemented\aug_0_19 (18).jpg
+train,Mild,Mild_0242.jpg,raw_mri\MildDemented\16 (4).jpg
+train,Mild,Mild_0243.jpg,raw_mri\MildDemented\aug_0_9 (7).jpg
+train,Mild,Mild_0244.jpg,raw_mri\MildDemented\aug_2_31 (10).jpg
+train,Mild,Mild_0245.jpg,raw_mri\MildDemented\aug_2_32 (6).jpg
+train,Mild,Mild_0246.jpg,raw_mri\MildDemented\aug_1_18 (8).jpg
+train,Mild,Mild_0247.jpg,raw_mri\MildDemented\aug_0_6 (13).jpg
+train,Mild,Mild_0248.jpg,raw_mri\MildDemented\aug_0_32 (14).jpg
+train,Mild,Mild_0249.jpg,raw_mri\MildDemented\aug_1_18 (24).jpg
+train,Mild,Mild_0250.jpg,raw_mri\MildDemented\2 (8).jpg
+train,Mild,Mild_0251.jpg,raw_mri\MildDemented\aug_0_9 (21).jpg
+train,Mild,Mild_0252.jpg,raw_mri\MildDemented\aug_1_10 (12).jpg
+train,Mild,Mild_0253.jpg,raw_mri\MildDemented\aug_0_6 (26).jpg
+train,Mild,Mild_0254.jpg,raw_mri\MildDemented\17 (21).jpg
+train,Mild,Mild_0255.jpg,raw_mri\MildDemented\20.jpg
+train,Mild,Mild_0256.jpg,raw_mri\MildDemented\27 (4).jpg
+train,Mild,Mild_0257.jpg,raw_mri\MildDemented\aug_2_31 (4).jpg
+train,Mild,Mild_0258.jpg,raw_mri\MildDemented\22 (17).jpg
+train,Mild,Mild_0259.jpg,raw_mri\MildDemented\20 (22).jpg
+train,Mild,Mild_0260.jpg,raw_mri\MildDemented\1 (4).jpg
+train,Mild,Mild_0261.jpg,raw_mri\MildDemented\10 (3).jpg
+train,Mild,Mild_0262.jpg,raw_mri\MildDemented\aug_1_9 (2).jpg
+train,Mild,Mild_0263.jpg,raw_mri\MildDemented\aug_1_3 (27).jpg
+train,Mild,Mild_0264.jpg,raw_mri\MildDemented\32 (12).jpg
+train,Mild,Mild_0265.jpg,raw_mri\MildDemented\aug_0_7 (23).jpg
+train,Mild,Mild_0266.jpg,raw_mri\MildDemented\12 (13).jpg
+train,Mild,Mild_0267.jpg,raw_mri\MildDemented\aug_1_10 (6).jpg
+train,Mild,Mild_0268.jpg,raw_mri\MildDemented\26 (10).jpg
+train,Mild,Mild_0269.jpg,raw_mri\MildDemented\17 (28).jpg
+train,Mild,Mild_0270.jpg,raw_mri\MildDemented\25 (6).jpg
+train,Mild,Mild_0271.jpg,raw_mri\MildDemented\aug_2_1 (3).jpg
+train,Mild,Mild_0272.jpg,raw_mri\MildDemented\aug_0_22 (12).jpg
+train,Mild,Mild_0273.jpg,raw_mri\MildDemented\32 (6).jpg
+train,Mild,Mild_0274.jpg,raw_mri\MildDemented\aug_2_26 (16).jpg
+train,Mild,Mild_0275.jpg,raw_mri\MildDemented\aug_0_7 (25).jpg
+train,Mild,Mild_0276.jpg,raw_mri\MildDemented\23 (8).jpg
+train,Mild,Mild_0277.jpg,raw_mri\MildDemented\23 (9).jpg
+train,Mild,Mild_0278.jpg,raw_mri\MildDemented\3 (9).jpg
+train,Mild,Mild_0279.jpg,raw_mri\MildDemented\aug_1_4 (2).jpg
+train,Mild,Mild_0280.jpg,raw_mri\MildDemented\29 (17).jpg
+train,Mild,Mild_0281.jpg,raw_mri\MildDemented\aug_1_12 (20).jpg
+train,Mild,Mild_0282.jpg,raw_mri\MildDemented\aug_1_14 (14).jpg
+train,Mild,Mild_0283.jpg,raw_mri\MildDemented\21 (6).jpg
+train,Mild,Mild_0284.jpg,raw_mri\MildDemented\8 (16).jpg
+train,Mild,Mild_0285.jpg,raw_mri\MildDemented\aug_2_18 (4).jpg
+train,Mild,Mild_0286.jpg,raw_mri\MildDemented\aug_2_19 (28).jpg
+train,Mild,Mild_0287.jpg,raw_mri\MildDemented\aug_1_16 (21).jpg
+train,Mild,Mild_0288.jpg,raw_mri\MildDemented\12 (23).jpg
+train,Mild,Mild_0289.jpg,raw_mri\MildDemented\aug_0_6 (3).jpg
+train,Mild,Mild_0290.jpg,raw_mri\MildDemented\24 (17).jpg
+train,Mild,Mild_0291.jpg,raw_mri\MildDemented\9 (24).jpg
+train,Mild,Mild_0292.jpg,raw_mri\MildDemented\aug_2_3.jpg
+train,Mild,Mild_0293.jpg,raw_mri\MildDemented\aug_2_17 (16).jpg
+train,Mild,Mild_0294.jpg,raw_mri\MildDemented\aug_0_30 (2).jpg
+train,Mild,Mild_0295.jpg,raw_mri\MildDemented\aug_1_14 (19).jpg
+train,Mild,Mild_0296.jpg,raw_mri\MildDemented\25 (9).jpg
+train,Mild,Mild_0297.jpg,raw_mri\MildDemented\3 (21).jpg
+train,Mild,Mild_0298.jpg,raw_mri\MildDemented\14 (16).jpg
+train,Mild,Mild_0299.jpg,raw_mri\MildDemented\7 (16).jpg
+test,Mild,Mild_0000.jpg,raw_mri\MildDemented\aug_2_7 (15).jpg
+test,Mild,Mild_0001.jpg,raw_mri\MildDemented\aug_2_27 (6).jpg
+test,Mild,Mild_0002.jpg,raw_mri\MildDemented\22 (5).jpg
+test,Mild,Mild_0003.jpg,raw_mri\MildDemented\aug_1_2 (23).jpg
+test,Mild,Mild_0004.jpg,raw_mri\MildDemented\aug_2_25 (7).jpg
+test,Mild,Mild_0005.jpg,raw_mri\MildDemented\6 (23).jpg
+test,Mild,Mild_0006.jpg,raw_mri\MildDemented\18 (3).jpg
+test,Mild,Mild_0007.jpg,raw_mri\MildDemented\aug_0_17 (21).jpg
+test,Mild,Mild_0008.jpg,raw_mri\MildDemented\aug_0_7 (14).jpg
+test,Mild,Mild_0009.jpg,raw_mri\MildDemented\aug_0_23 (28).jpg
+test,Mild,Mild_0010.jpg,raw_mri\MildDemented\aug_0_18 (13).jpg
+test,Mild,Mild_0011.jpg,raw_mri\MildDemented\aug_2_7 (18).jpg
+test,Mild,Mild_0012.jpg,raw_mri\MildDemented\aug_0_15 (22).jpg
+test,Mild,Mild_0013.jpg,raw_mri\MildDemented\8 (13).jpg
+test,Mild,Mild_0014.jpg,raw_mri\MildDemented\aug_2_6 (26).jpg
+test,Mild,Mild_0015.jpg,raw_mri\MildDemented\aug_0_18 (27).jpg
+test,Mild,Mild_0016.jpg,raw_mri\MildDemented\aug_1_3 (4).jpg
+test,Mild,Mild_0017.jpg,raw_mri\MildDemented\aug_1_30 (14).jpg
+test,Mild,Mild_0018.jpg,raw_mri\MildDemented\aug_2_22 (22).jpg
+test,Mild,Mild_0019.jpg,raw_mri\MildDemented\aug_1_26 (18).jpg
+test,Mild,Mild_0020.jpg,raw_mri\MildDemented\aug_1_13 (2).jpg
+test,Mild,Mild_0021.jpg,raw_mri\MildDemented\21 (10).jpg
+test,Mild,Mild_0022.jpg,raw_mri\MildDemented\aug_0_2 (16).jpg
+test,Mild,Mild_0023.jpg,raw_mri\MildDemented\aug_1_12 (21).jpg
+test,Mild,Mild_0024.jpg,raw_mri\MildDemented\8 (4).jpg
+test,Mild,Mild_0025.jpg,raw_mri\MildDemented\aug_1_4 (25).jpg
+test,Mild,Mild_0026.jpg,raw_mri\MildDemented\aug_0_13 (20).jpg
+test,Mild,Mild_0027.jpg,raw_mri\MildDemented\aug_1_16 (20).jpg
+test,Mild,Mild_0028.jpg,raw_mri\MildDemented\aug_1_10 (17).jpg
+test,Mild,Mild_0029.jpg,raw_mri\MildDemented\aug_2_32 (27).jpg
+test,Mild,Mild_0030.jpg,raw_mri\MildDemented\29 (10).jpg
+test,Mild,Mild_0031.jpg,raw_mri\MildDemented\20 (14).jpg
+test,Mild,Mild_0032.jpg,raw_mri\MildDemented\31 (11).jpg
+test,Mild,Mild_0033.jpg,raw_mri\MildDemented\25.jpg
+test,Mild,Mild_0034.jpg,raw_mri\MildDemented\aug_1_22 (28).jpg
+test,Mild,Mild_0035.jpg,raw_mri\MildDemented\aug_1_27 (10).jpg
+test,Mild,Mild_0036.jpg,raw_mri\MildDemented\aug_2_20 (24).jpg
+test,Mild,Mild_0037.jpg,raw_mri\MildDemented\aug_2_8 (27).jpg
+test,Mild,Mild_0038.jpg,raw_mri\MildDemented\aug_0_18 (10).jpg
+test,Mild,Mild_0039.jpg,raw_mri\MildDemented\aug_2_2 (2).jpg
+test,Mild,Mild_0040.jpg,raw_mri\MildDemented\aug_1_20 (11).jpg
+test,Mild,Mild_0041.jpg,raw_mri\MildDemented\aug_2_9 (3).jpg
+test,Mild,Mild_0042.jpg,raw_mri\MildDemented\aug_0_30 (19).jpg
+test,Mild,Mild_0043.jpg,raw_mri\MildDemented\aug_0_32 (20).jpg
+test,Mild,Mild_0044.jpg,raw_mri\MildDemented\aug_1_21 (2).jpg
+test,Mild,Mild_0045.jpg,raw_mri\MildDemented\aug_0_25 (7).jpg
+test,Mild,Mild_0046.jpg,raw_mri\MildDemented\aug_2_9 (5).jpg
+test,Mild,Mild_0047.jpg,raw_mri\MildDemented\aug_2_13 (10).jpg
+test,Mild,Mild_0048.jpg,raw_mri\MildDemented\aug_0_4 (7).jpg
+test,Mild,Mild_0049.jpg,raw_mri\MildDemented\aug_1_6 (13).jpg
+test,Mild,Mild_0050.jpg,raw_mri\MildDemented\8 (14).jpg
+test,Mild,Mild_0051.jpg,raw_mri\MildDemented\aug_2_31 (13).jpg
+test,Mild,Mild_0052.jpg,raw_mri\MildDemented\aug_0_24 (24).jpg
+test,Mild,Mild_0053.jpg,raw_mri\MildDemented\aug_2_19 (17).jpg
+test,Mild,Mild_0054.jpg,raw_mri\MildDemented\aug_2_22 (10).jpg
+test,Mild,Mild_0055.jpg,raw_mri\MildDemented\31 (27).jpg
+test,Mild,Mild_0056.jpg,raw_mri\MildDemented\aug_0_24 (27).jpg
+test,Mild,Mild_0057.jpg,raw_mri\MildDemented\aug_1_27 (13).jpg
+test,Mild,Mild_0058.jpg,raw_mri\MildDemented\aug_2_25 (12).jpg
+test,Mild,Mild_0059.jpg,raw_mri\MildDemented\aug_1_6 (5).jpg
+test,Mild,Mild_0060.jpg,raw_mri\MildDemented\aug_0_30 (17).jpg
+test,Mild,Mild_0061.jpg,raw_mri\MildDemented\aug_1_32 (20).jpg
+test,Mild,Mild_0062.jpg,raw_mri\MildDemented\aug_1_28 (4).jpg
+test,Mild,Mild_0063.jpg,raw_mri\MildDemented\27 (15).jpg
+test,Mild,Mild_0064.jpg,raw_mri\MildDemented\aug_2_4 (25).jpg
+test,Mild,Mild_0065.jpg,raw_mri\MildDemented\14 (3).jpg
+test,Mild,Mild_0066.jpg,raw_mri\MildDemented\aug_1_17 (2).jpg
+test,Mild,Mild_0067.jpg,raw_mri\MildDemented\aug_2_9 (6).jpg
+test,Mild,Mild_0068.jpg,raw_mri\MildDemented\aug_1_2 (8).jpg
+test,Mild,Mild_0069.jpg,raw_mri\MildDemented\aug_2_26 (28).jpg
+test,Mild,Mild_0070.jpg,raw_mri\MildDemented\aug_1_10.jpg
+test,Mild,Mild_0071.jpg,raw_mri\MildDemented\aug_2_28 (5).jpg
+test,Mild,Mild_0072.jpg,raw_mri\MildDemented\aug_1_7 (11).jpg
+test,Mild,Mild_0073.jpg,raw_mri\MildDemented\30 (11).jpg
+test,Mild,Mild_0074.jpg,raw_mri\MildDemented\aug_2_20.jpg
+test,Mild,Mild_0075.jpg,raw_mri\MildDemented\28 (11).jpg
+test,Mild,Mild_0076.jpg,raw_mri\MildDemented\aug_2_10.jpg
+test,Mild,Mild_0077.jpg,raw_mri\MildDemented\aug_2_11 (15).jpg
+test,Mild,Mild_0078.jpg,raw_mri\MildDemented\15 (24).jpg
+test,Mild,Mild_0079.jpg,raw_mri\MildDemented\aug_0_29 (21).jpg
+test,Mild,Mild_0080.jpg,raw_mri\MildDemented\aug_2_13 (13).jpg
+test,Mild,Mild_0081.jpg,raw_mri\MildDemented\32 (9).jpg
+test,Mild,Mild_0082.jpg,raw_mri\MildDemented\aug_2_14 (23).jpg
+test,Mild,Mild_0083.jpg,raw_mri\MildDemented\aug_2_6 (4).jpg
+test,Mild,Mild_0084.jpg,raw_mri\MildDemented\aug_1_1 (25).jpg
+test,Mild,Mild_0085.jpg,raw_mri\MildDemented\aug_1_30 (16).jpg
+test,Mild,Mild_0086.jpg,raw_mri\MildDemented\aug_1_15 (21).jpg
+test,Mild,Mild_0087.jpg,raw_mri\MildDemented\aug_0_1 (2).jpg
+test,Mild,Mild_0088.jpg,raw_mri\MildDemented\aug_0_7 (22).jpg
+test,Mild,Mild_0089.jpg,raw_mri\MildDemented\aug_1_30 (11).jpg
+test,Mild,Mild_0090.jpg,raw_mri\MildDemented\aug_0_31 (13).jpg
+test,Mild,Mild_0091.jpg,raw_mri\MildDemented\aug_2_21 (13).jpg
+test,Mild,Mild_0092.jpg,raw_mri\MildDemented\aug_2_3 (21).jpg
+test,Mild,Mild_0093.jpg,raw_mri\MildDemented\aug_0_23 (11).jpg
+test,Mild,Mild_0094.jpg,raw_mri\MildDemented\aug_1_23 (27).jpg
+test,Mild,Mild_0095.jpg,raw_mri\MildDemented\29 (8).jpg
+test,Mild,Mild_0096.jpg,raw_mri\MildDemented\8 (23).jpg
+test,Mild,Mild_0097.jpg,raw_mri\MildDemented\aug_2_4 (26).jpg
+test,Mild,Mild_0098.jpg,raw_mri\MildDemented\8 (25).jpg
+test,Mild,Mild_0099.jpg,raw_mri\MildDemented\aug_0_13 (26).jpg
+train,Moderate,Moderate_0000.jpg,raw_mri\ModerateDemented\aug_12_22.jpg
+train,Moderate,Moderate_0001.jpg,raw_mri\ModerateDemented\aug_48_7 (2).jpg
+train,Moderate,Moderate_0002.jpg,raw_mri\ModerateDemented\aug_10_3 (2).jpg
+train,Moderate,Moderate_0003.jpg,raw_mri\ModerateDemented\aug_31_31 (2).jpg
+train,Moderate,Moderate_0004.jpg,raw_mri\ModerateDemented\aug_27_19 (2).jpg
+train,Moderate,Moderate_0005.jpg,raw_mri\ModerateDemented\26.jpg
+train,Moderate,Moderate_0006.jpg,raw_mri\ModerateDemented\aug_29_29.jpg
+train,Moderate,Moderate_0007.jpg,raw_mri\ModerateDemented\aug_33_6.jpg
+train,Moderate,Moderate_0008.jpg,raw_mri\ModerateDemented\aug_3_5.jpg
+train,Moderate,Moderate_0009.jpg,raw_mri\ModerateDemented\aug_25_9 (2).jpg
+train,Moderate,Moderate_0010.jpg,raw_mri\ModerateDemented\aug_13_5.jpg
+train,Moderate,Moderate_0011.jpg,raw_mri\ModerateDemented\aug_6_20.jpg
+train,Moderate,Moderate_0012.jpg,raw_mri\ModerateDemented\aug_6_25 (2).jpg
+train,Moderate,Moderate_0013.jpg,raw_mri\ModerateDemented\aug_1_18 (2).jpg
+train,Moderate,Moderate_0014.jpg,raw_mri\ModerateDemented\aug_15_31 (2).jpg
+train,Moderate,Moderate_0015.jpg,raw_mri\ModerateDemented\aug_31_15.jpg
+train,Moderate,Moderate_0016.jpg,raw_mri\ModerateDemented\aug_30_19 (2).jpg
+train,Moderate,Moderate_0017.jpg,raw_mri\ModerateDemented\aug_34_9.jpg
+train,Moderate,Moderate_0018.jpg,raw_mri\ModerateDemented\aug_29_14.jpg
+train,Moderate,Moderate_0019.jpg,raw_mri\ModerateDemented\aug_14_29.jpg
+train,Moderate,Moderate_0020.jpg,raw_mri\ModerateDemented\aug_17_5 (2).jpg
+train,Moderate,Moderate_0021.jpg,raw_mri\ModerateDemented\aug_0_29.jpg
+train,Moderate,Moderate_0022.jpg,raw_mri\ModerateDemented\aug_2_14.jpg
+train,Moderate,Moderate_0023.jpg,raw_mri\ModerateDemented\aug_22_32 (2).jpg
+train,Moderate,Moderate_0024.jpg,raw_mri\ModerateDemented\aug_28_13 (2).jpg
+train,Moderate,Moderate_0025.jpg,raw_mri\ModerateDemented\aug_42_2 (2).jpg
+train,Moderate,Moderate_0026.jpg,raw_mri\ModerateDemented\aug_8_12 (2).jpg
+train,Moderate,Moderate_0027.jpg,raw_mri\ModerateDemented\aug_24_23 (2).jpg
+train,Moderate,Moderate_0028.jpg,raw_mri\ModerateDemented\aug_2_8.jpg
+train,Moderate,Moderate_0029.jpg,raw_mri\ModerateDemented\aug_10_10 (2).jpg
+train,Moderate,Moderate_0030.jpg,raw_mri\ModerateDemented\aug_31_17 (2).jpg
+train,Moderate,Moderate_0031.jpg,raw_mri\ModerateDemented\aug_28_17.jpg
+train,Moderate,Moderate_0032.jpg,raw_mri\ModerateDemented\aug_1_27 (2).jpg
+train,Moderate,Moderate_0033.jpg,raw_mri\ModerateDemented\aug_13_25 (2).jpg
+train,Moderate,Moderate_0034.jpg,raw_mri\ModerateDemented\aug_42_23.jpg
+train,Moderate,Moderate_0035.jpg,raw_mri\ModerateDemented\aug_14_28 (2).jpg
+train,Moderate,Moderate_0036.jpg,raw_mri\ModerateDemented\aug_20_27.jpg
+train,Moderate,Moderate_0037.jpg,raw_mri\ModerateDemented\aug_32_26 (2).jpg
+train,Moderate,Moderate_0038.jpg,raw_mri\ModerateDemented\aug_4_13.jpg
+train,Moderate,Moderate_0039.jpg,raw_mri\ModerateDemented\aug_23_17 (2).jpg
+train,Moderate,Moderate_0040.jpg,raw_mri\ModerateDemented\aug_41_26 (2).jpg
+train,Moderate,Moderate_0041.jpg,raw_mri\ModerateDemented\aug_40_17 (2).jpg
+train,Moderate,Moderate_0042.jpg,raw_mri\ModerateDemented\aug_33_21.jpg
+train,Moderate,Moderate_0043.jpg,raw_mri\ModerateDemented\aug_13_7 (2).jpg
+train,Moderate,Moderate_0044.jpg,raw_mri\ModerateDemented\aug_12_10 (2).jpg
+train,Moderate,Moderate_0045.jpg,raw_mri\ModerateDemented\aug_31_25 (2).jpg
+train,Moderate,Moderate_0046.jpg,raw_mri\ModerateDemented\aug_39_20 (2).jpg
+train,Moderate,Moderate_0047.jpg,raw_mri\ModerateDemented\aug_16_16 (2).jpg
+train,Moderate,Moderate_0048.jpg,raw_mri\ModerateDemented\aug_45_12.jpg
+train,Moderate,Moderate_0049.jpg,raw_mri\ModerateDemented\aug_41_14 (2).jpg
+train,Moderate,Moderate_0050.jpg,raw_mri\ModerateDemented\aug_37_15 (2).jpg
+train,Moderate,Moderate_0051.jpg,raw_mri\ModerateDemented\aug_30_27.jpg
+train,Moderate,Moderate_0052.jpg,raw_mri\ModerateDemented\aug_19_19 (2).jpg
+train,Moderate,Moderate_0053.jpg,raw_mri\ModerateDemented\aug_41_27.jpg
+train,Moderate,Moderate_0054.jpg,raw_mri\ModerateDemented\aug_35_23.jpg
+train,Moderate,Moderate_0055.jpg,raw_mri\ModerateDemented\aug_25_17.jpg
+train,Moderate,Moderate_0056.jpg,raw_mri\ModerateDemented\aug_13_16 (2).jpg
+train,Moderate,Moderate_0057.jpg,raw_mri\ModerateDemented\aug_47_26.jpg
+train,Moderate,Moderate_0058.jpg,raw_mri\ModerateDemented\aug_46_11.jpg
+train,Moderate,Moderate_0059.jpg,raw_mri\ModerateDemented\8 (2).jpg
+train,Moderate,Moderate_0060.jpg,raw_mri\ModerateDemented\aug_6_6.jpg
+train,Moderate,Moderate_0061.jpg,raw_mri\ModerateDemented\aug_48_21.jpg
+train,Moderate,Moderate_0062.jpg,raw_mri\ModerateDemented\aug_34_14.jpg
+train,Moderate,Moderate_0063.jpg,raw_mri\ModerateDemented\aug_20_27 (2).jpg
+train,Moderate,Moderate_0064.jpg,raw_mri\ModerateDemented\aug_26_14 (2).jpg
+train,Moderate,Moderate_0065.jpg,raw_mri\ModerateDemented\aug_47_13.jpg
+train,Moderate,Moderate_0066.jpg,raw_mri\ModerateDemented\aug_34_20.jpg
+train,Moderate,Moderate_0067.jpg,raw_mri\ModerateDemented\aug_13_4 (2).jpg
+train,Moderate,Moderate_0068.jpg,raw_mri\ModerateDemented\aug_38_23 (2).jpg
+train,Moderate,Moderate_0069.jpg,raw_mri\ModerateDemented\aug_17_1.jpg
+train,Moderate,Moderate_0070.jpg,raw_mri\ModerateDemented\aug_4_9 (2).jpg
+train,Moderate,Moderate_0071.jpg,raw_mri\ModerateDemented\aug_20_5.jpg
+train,Moderate,Moderate_0072.jpg,raw_mri\ModerateDemented\aug_20_26.jpg
+train,Moderate,Moderate_0073.jpg,raw_mri\ModerateDemented\22.jpg
+train,Moderate,Moderate_0074.jpg,raw_mri\ModerateDemented\23.jpg
+train,Moderate,Moderate_0075.jpg,raw_mri\ModerateDemented\aug_30_25 (2).jpg
+train,Moderate,Moderate_0076.jpg,raw_mri\ModerateDemented\aug_41_13.jpg
+train,Moderate,Moderate_0077.jpg,raw_mri\ModerateDemented\aug_22_24 (2).jpg
+train,Moderate,Moderate_0078.jpg,raw_mri\ModerateDemented\aug_11_1 (2).jpg
+train,Moderate,Moderate_0079.jpg,raw_mri\ModerateDemented\aug_0_19 (2).jpg
+train,Moderate,Moderate_0080.jpg,raw_mri\ModerateDemented\aug_37_32.jpg
+train,Moderate,Moderate_0081.jpg,raw_mri\ModerateDemented\aug_35_23 (2).jpg
+train,Moderate,Moderate_0082.jpg,raw_mri\ModerateDemented\aug_27_11 (2).jpg
+train,Moderate,Moderate_0083.jpg,raw_mri\ModerateDemented\aug_11_26 (2).jpg
+train,Moderate,Moderate_0084.jpg,raw_mri\ModerateDemented\aug_10_24 (2).jpg
+train,Moderate,Moderate_0085.jpg,raw_mri\ModerateDemented\aug_28_23 (2).jpg
+train,Moderate,Moderate_0086.jpg,raw_mri\ModerateDemented\aug_16_25.jpg
+train,Moderate,Moderate_0087.jpg,raw_mri\ModerateDemented\aug_0_12.jpg
+train,Moderate,Moderate_0088.jpg,raw_mri\ModerateDemented\aug_7_29 (2).jpg
+train,Moderate,Moderate_0089.jpg,raw_mri\ModerateDemented\aug_3_25 (2).jpg
+train,Moderate,Moderate_0090.jpg,raw_mri\ModerateDemented\aug_32_16 (2).jpg
+train,Moderate,Moderate_0091.jpg,raw_mri\ModerateDemented\aug_22_3.jpg
+train,Moderate,Moderate_0092.jpg,raw_mri\ModerateDemented\aug_12_5 (2).jpg
+train,Moderate,Moderate_0093.jpg,raw_mri\ModerateDemented\aug_4_18.jpg
+train,Moderate,Moderate_0094.jpg,raw_mri\ModerateDemented\aug_36_8 (2).jpg
+train,Moderate,Moderate_0095.jpg,raw_mri\ModerateDemented\aug_14_17 (2).jpg
+train,Moderate,Moderate_0096.jpg,raw_mri\ModerateDemented\aug_23_15 (2).jpg
+train,Moderate,Moderate_0097.jpg,raw_mri\ModerateDemented\aug_43_26.jpg
+train,Moderate,Moderate_0098.jpg,raw_mri\ModerateDemented\aug_1_6 (2).jpg
+train,Moderate,Moderate_0099.jpg,raw_mri\ModerateDemented\aug_43_3.jpg
+train,Moderate,Moderate_0100.jpg,raw_mri\ModerateDemented\aug_29_32 (2).jpg
+train,Moderate,Moderate_0101.jpg,raw_mri\ModerateDemented\aug_42_25.jpg
+train,Moderate,Moderate_0102.jpg,raw_mri\ModerateDemented\aug_44_7.jpg
+train,Moderate,Moderate_0103.jpg,raw_mri\ModerateDemented\aug_46_25.jpg
+train,Moderate,Moderate_0104.jpg,raw_mri\ModerateDemented\aug_29_30.jpg
+train,Moderate,Moderate_0105.jpg,raw_mri\ModerateDemented\aug_45_32.jpg
+train,Moderate,Moderate_0106.jpg,raw_mri\ModerateDemented\aug_32_8 (2).jpg
+train,Moderate,Moderate_0107.jpg,raw_mri\ModerateDemented\aug_37_8 (2).jpg
+train,Moderate,Moderate_0108.jpg,raw_mri\ModerateDemented\aug_18_19.jpg
+train,Moderate,Moderate_0109.jpg,raw_mri\ModerateDemented\aug_45_21.jpg
+train,Moderate,Moderate_0110.jpg,raw_mri\ModerateDemented\aug_20_14.jpg
+train,Moderate,Moderate_0111.jpg,raw_mri\ModerateDemented\aug_46_15.jpg
+train,Moderate,Moderate_0112.jpg,raw_mri\ModerateDemented\aug_14_8 (2).jpg
+train,Moderate,Moderate_0113.jpg,raw_mri\ModerateDemented\aug_1_12 (2).jpg
+train,Moderate,Moderate_0114.jpg,raw_mri\ModerateDemented\aug_28_19.jpg
+train,Moderate,Moderate_0115.jpg,raw_mri\ModerateDemented\aug_12_5.jpg
+train,Moderate,Moderate_0116.jpg,raw_mri\ModerateDemented\aug_10_16.jpg
+train,Moderate,Moderate_0117.jpg,raw_mri\ModerateDemented\aug_35_17 (2).jpg
+train,Moderate,Moderate_0118.jpg,raw_mri\ModerateDemented\aug_34_15.jpg
+train,Moderate,Moderate_0119.jpg,raw_mri\ModerateDemented\aug_20_22 (2).jpg
+train,Moderate,Moderate_0120.jpg,raw_mri\ModerateDemented\aug_48_28 (2).jpg
+train,Moderate,Moderate_0121.jpg,raw_mri\ModerateDemented\aug_38_12 (2).jpg
+train,Moderate,Moderate_0122.jpg,raw_mri\ModerateDemented\aug_16_18.jpg
+train,Moderate,Moderate_0123.jpg,raw_mri\ModerateDemented\aug_4_32 (2).jpg
+train,Moderate,Moderate_0124.jpg,raw_mri\ModerateDemented\aug_25_18 (2).jpg
+train,Moderate,Moderate_0125.jpg,raw_mri\ModerateDemented\aug_32_1 (2).jpg
+train,Moderate,Moderate_0126.jpg,raw_mri\ModerateDemented\aug_44_5.jpg
+train,Moderate,Moderate_0127.jpg,raw_mri\ModerateDemented\aug_42_1.jpg
+train,Moderate,Moderate_0128.jpg,raw_mri\ModerateDemented\aug_9_13.jpg
+train,Moderate,Moderate_0129.jpg,raw_mri\ModerateDemented\aug_16_20 (2).jpg
+train,Moderate,Moderate_0130.jpg,raw_mri\ModerateDemented\aug_35_6.jpg
+train,Moderate,Moderate_0131.jpg,raw_mri\ModerateDemented\aug_44_2 (2).jpg
+train,Moderate,Moderate_0132.jpg,raw_mri\ModerateDemented\aug_0_31.jpg
+train,Moderate,Moderate_0133.jpg,raw_mri\ModerateDemented\aug_18_18 (2).jpg
+train,Moderate,Moderate_0134.jpg,raw_mri\ModerateDemented\aug_0_2 (2).jpg
+train,Moderate,Moderate_0135.jpg,raw_mri\ModerateDemented\aug_43_4 (2).jpg
+train,Moderate,Moderate_0136.jpg,raw_mri\ModerateDemented\aug_8_25.jpg
+train,Moderate,Moderate_0137.jpg,raw_mri\ModerateDemented\aug_8_11 (2).jpg
+train,Moderate,Moderate_0138.jpg,raw_mri\ModerateDemented\29 (2).jpg
+train,Moderate,Moderate_0139.jpg,raw_mri\ModerateDemented\aug_36_32 (2).jpg
+train,Moderate,Moderate_0140.jpg,raw_mri\ModerateDemented\aug_4_8 (2).jpg
+train,Moderate,Moderate_0141.jpg,raw_mri\ModerateDemented\aug_41_18 (2).jpg
+train,Moderate,Moderate_0142.jpg,raw_mri\ModerateDemented\aug_0_21.jpg
+train,Moderate,Moderate_0143.jpg,raw_mri\ModerateDemented\aug_40_27 (2).jpg
+train,Moderate,Moderate_0144.jpg,raw_mri\ModerateDemented\aug_8_32.jpg
+train,Moderate,Moderate_0145.jpg,raw_mri\ModerateDemented\aug_20_4.jpg
+train,Moderate,Moderate_0146.jpg,raw_mri\ModerateDemented\aug_18_20.jpg
+train,Moderate,Moderate_0147.jpg,raw_mri\ModerateDemented\aug_30_18 (2).jpg
+train,Moderate,Moderate_0148.jpg,raw_mri\ModerateDemented\aug_24_17 (2).jpg
+train,Moderate,Moderate_0149.jpg,raw_mri\ModerateDemented\aug_28_22.jpg
+train,Moderate,Moderate_0150.jpg,raw_mri\ModerateDemented\aug_10_8.jpg
+train,Moderate,Moderate_0151.jpg,raw_mri\ModerateDemented\aug_13_14.jpg
+train,Moderate,Moderate_0152.jpg,raw_mri\ModerateDemented\aug_32_18 (2).jpg
+train,Moderate,Moderate_0153.jpg,raw_mri\ModerateDemented\aug_9_30 (2).jpg
+train,Moderate,Moderate_0154.jpg,raw_mri\ModerateDemented\aug_13_2.jpg
+train,Moderate,Moderate_0155.jpg,raw_mri\ModerateDemented\aug_3_14 (2).jpg
+train,Moderate,Moderate_0156.jpg,raw_mri\ModerateDemented\aug_33_7 (2).jpg
+train,Moderate,Moderate_0157.jpg,raw_mri\ModerateDemented\aug_20_32 (2).jpg
+train,Moderate,Moderate_0158.jpg,raw_mri\ModerateDemented\aug_41_7.jpg
+train,Moderate,Moderate_0159.jpg,raw_mri\ModerateDemented\aug_25_4 (2).jpg
+train,Moderate,Moderate_0160.jpg,raw_mri\ModerateDemented\aug_33_11.jpg
+train,Moderate,Moderate_0161.jpg,raw_mri\ModerateDemented\aug_17_29 (2).jpg
+train,Moderate,Moderate_0162.jpg,raw_mri\ModerateDemented\aug_8_15 (2).jpg
+train,Moderate,Moderate_0163.jpg,raw_mri\ModerateDemented\aug_5_21.jpg
+train,Moderate,Moderate_0164.jpg,raw_mri\ModerateDemented\aug_41_29.jpg
+train,Moderate,Moderate_0165.jpg,raw_mri\ModerateDemented\aug_28_14 (2).jpg
+train,Moderate,Moderate_0166.jpg,raw_mri\ModerateDemented\aug_28_30 (2).jpg
+train,Moderate,Moderate_0167.jpg,raw_mri\ModerateDemented\aug_18_25 (2).jpg
+train,Moderate,Moderate_0168.jpg,raw_mri\ModerateDemented\aug_32_14 (2).jpg
+train,Moderate,Moderate_0169.jpg,raw_mri\ModerateDemented\aug_15_2 (2).jpg
+train,Moderate,Moderate_0170.jpg,raw_mri\ModerateDemented\aug_25_22.jpg
+train,Moderate,Moderate_0171.jpg,raw_mri\ModerateDemented\aug_31_23.jpg
+train,Moderate,Moderate_0172.jpg,raw_mri\ModerateDemented\aug_35_25.jpg
+train,Moderate,Moderate_0173.jpg,raw_mri\ModerateDemented\aug_32_32.jpg
+train,Moderate,Moderate_0174.jpg,raw_mri\ModerateDemented\aug_45_13.jpg
+train,Moderate,Moderate_0175.jpg,raw_mri\ModerateDemented\aug_9_15.jpg
+train,Moderate,Moderate_0176.jpg,raw_mri\ModerateDemented\aug_36_27 (2).jpg
+train,Moderate,Moderate_0177.jpg,raw_mri\ModerateDemented\aug_17_13 (2).jpg
+train,Moderate,Moderate_0178.jpg,raw_mri\ModerateDemented\aug_40_5 (2).jpg
+train,Moderate,Moderate_0179.jpg,raw_mri\ModerateDemented\aug_36_22.jpg
+train,Moderate,Moderate_0180.jpg,raw_mri\ModerateDemented\aug_27_3 (2).jpg
+train,Moderate,Moderate_0181.jpg,raw_mri\ModerateDemented\aug_27_31.jpg
+train,Moderate,Moderate_0182.jpg,raw_mri\ModerateDemented\aug_43_2.jpg
+train,Moderate,Moderate_0183.jpg,raw_mri\ModerateDemented\aug_47_2.jpg
+train,Moderate,Moderate_0184.jpg,raw_mri\ModerateDemented\aug_32_12 (2).jpg
+train,Moderate,Moderate_0185.jpg,raw_mri\ModerateDemented\aug_47_17 (2).jpg
+train,Moderate,Moderate_0186.jpg,raw_mri\ModerateDemented\aug_10_2.jpg
+train,Moderate,Moderate_0187.jpg,raw_mri\ModerateDemented\aug_26_1.jpg
+train,Moderate,Moderate_0188.jpg,raw_mri\ModerateDemented\aug_43_29 (2).jpg
+train,Moderate,Moderate_0189.jpg,raw_mri\ModerateDemented\aug_42_30.jpg
+train,Moderate,Moderate_0190.jpg,raw_mri\ModerateDemented\aug_48_30 (2).jpg
+train,Moderate,Moderate_0191.jpg,raw_mri\ModerateDemented\aug_40_31.jpg
+train,Moderate,Moderate_0192.jpg,raw_mri\ModerateDemented\aug_34_18 (2).jpg
+train,Moderate,Moderate_0193.jpg,raw_mri\ModerateDemented\aug_4_7 (2).jpg
+train,Moderate,Moderate_0194.jpg,raw_mri\ModerateDemented\aug_14_5 (2).jpg
+train,Moderate,Moderate_0195.jpg,raw_mri\ModerateDemented\aug_25_27.jpg
+train,Moderate,Moderate_0196.jpg,raw_mri\ModerateDemented\aug_17_8.jpg
+train,Moderate,Moderate_0197.jpg,raw_mri\ModerateDemented\aug_48_22 (2).jpg
+train,Moderate,Moderate_0198.jpg,raw_mri\ModerateDemented\aug_12_28 (2).jpg
+train,Moderate,Moderate_0199.jpg,raw_mri\ModerateDemented\21.jpg
+train,Moderate,Moderate_0200.jpg,raw_mri\ModerateDemented\aug_4_1 (2).jpg
+train,Moderate,Moderate_0201.jpg,raw_mri\ModerateDemented\aug_46_7 (2).jpg
+train,Moderate,Moderate_0202.jpg,raw_mri\ModerateDemented\aug_21_22 (2).jpg
+train,Moderate,Moderate_0203.jpg,raw_mri\ModerateDemented\aug_18_16 (2).jpg
+train,Moderate,Moderate_0204.jpg,raw_mri\ModerateDemented\aug_48_22.jpg
+train,Moderate,Moderate_0205.jpg,raw_mri\ModerateDemented\aug_44_27 (2).jpg
+train,Moderate,Moderate_0206.jpg,raw_mri\ModerateDemented\aug_36_8.jpg
+train,Moderate,Moderate_0207.jpg,raw_mri\ModerateDemented\aug_35_14 (2).jpg
+train,Moderate,Moderate_0208.jpg,raw_mri\ModerateDemented\20 (2).jpg
+train,Moderate,Moderate_0209.jpg,raw_mri\ModerateDemented\aug_9_13 (2).jpg
+train,Moderate,Moderate_0210.jpg,raw_mri\ModerateDemented\aug_11_19.jpg
+train,Moderate,Moderate_0211.jpg,raw_mri\ModerateDemented\aug_40_10.jpg
+train,Moderate,Moderate_0212.jpg,raw_mri\ModerateDemented\aug_3_1 (2).jpg
+train,Moderate,Moderate_0213.jpg,raw_mri\ModerateDemented\aug_43_10.jpg
+train,Moderate,Moderate_0214.jpg,raw_mri\ModerateDemented\aug_0_13 (2).jpg
+train,Moderate,Moderate_0215.jpg,raw_mri\ModerateDemented\aug_44_19.jpg
+train,Moderate,Moderate_0216.jpg,raw_mri\ModerateDemented\aug_8_16 (2).jpg
+train,Moderate,Moderate_0217.jpg,raw_mri\ModerateDemented\aug_23_15.jpg
+train,Moderate,Moderate_0218.jpg,raw_mri\ModerateDemented\aug_27_16 (2).jpg
+train,Moderate,Moderate_0219.jpg,raw_mri\ModerateDemented\aug_38_17.jpg
+train,Moderate,Moderate_0220.jpg,raw_mri\ModerateDemented\aug_25_9.jpg
+train,Moderate,Moderate_0221.jpg,raw_mri\ModerateDemented\aug_14_19.jpg
+train,Moderate,Moderate_0222.jpg,raw_mri\ModerateDemented\aug_21_29 (2).jpg
+train,Moderate,Moderate_0223.jpg,raw_mri\ModerateDemented\aug_2_29.jpg
+train,Moderate,Moderate_0224.jpg,raw_mri\ModerateDemented\aug_16_20.jpg
+train,Moderate,Moderate_0225.jpg,raw_mri\ModerateDemented\aug_1_16.jpg
+train,Moderate,Moderate_0226.jpg,raw_mri\ModerateDemented\aug_2_10 (2).jpg
+train,Moderate,Moderate_0227.jpg,raw_mri\ModerateDemented\aug_43_11 (2).jpg
+train,Moderate,Moderate_0228.jpg,raw_mri\ModerateDemented\aug_6_11 (2).jpg
+train,Moderate,Moderate_0229.jpg,raw_mri\ModerateDemented\aug_9_17 (2).jpg
+train,Moderate,Moderate_0230.jpg,raw_mri\ModerateDemented\aug_5_19 (2).jpg
+train,Moderate,Moderate_0231.jpg,raw_mri\ModerateDemented\aug_23_5.jpg
+train,Moderate,Moderate_0232.jpg,raw_mri\ModerateDemented\aug_47_14 (2).jpg
+train,Moderate,Moderate_0233.jpg,raw_mri\ModerateDemented\aug_25_2 (2).jpg
+train,Moderate,Moderate_0234.jpg,raw_mri\ModerateDemented\aug_28_7.jpg
+train,Moderate,Moderate_0235.jpg,raw_mri\ModerateDemented\aug_4_12.jpg
+train,Moderate,Moderate_0236.jpg,raw_mri\ModerateDemented\aug_2_22 (2).jpg
+train,Moderate,Moderate_0237.jpg,raw_mri\ModerateDemented\aug_32_28.jpg
+train,Moderate,Moderate_0238.jpg,raw_mri\ModerateDemented\30.jpg
+train,Moderate,Moderate_0239.jpg,raw_mri\ModerateDemented\aug_15_10.jpg
+train,Moderate,Moderate_0240.jpg,raw_mri\ModerateDemented\aug_47_12 (2).jpg
+train,Moderate,Moderate_0241.jpg,raw_mri\ModerateDemented\aug_33_4 (2).jpg
+train,Moderate,Moderate_0242.jpg,raw_mri\ModerateDemented\aug_48_14 (2).jpg
+train,Moderate,Moderate_0243.jpg,raw_mri\ModerateDemented\aug_6_5 (2).jpg
+train,Moderate,Moderate_0244.jpg,raw_mri\ModerateDemented\aug_47_16 (2).jpg
+train,Moderate,Moderate_0245.jpg,raw_mri\ModerateDemented\aug_47_17.jpg
+train,Moderate,Moderate_0246.jpg,raw_mri\ModerateDemented\aug_5_8 (2).jpg
+train,Moderate,Moderate_0247.jpg,raw_mri\ModerateDemented\aug_10_14 (2).jpg
+train,Moderate,Moderate_0248.jpg,raw_mri\ModerateDemented\aug_47_8 (2).jpg
+train,Moderate,Moderate_0249.jpg,raw_mri\ModerateDemented\aug_2_19.jpg
+train,Moderate,Moderate_0250.jpg,raw_mri\ModerateDemented\aug_40_18.jpg
+train,Moderate,Moderate_0251.jpg,raw_mri\ModerateDemented\aug_31_5 (2).jpg
+train,Moderate,Moderate_0252.jpg,raw_mri\ModerateDemented\aug_22_18 (2).jpg
+train,Moderate,Moderate_0253.jpg,raw_mri\ModerateDemented\aug_44_26 (2).jpg
+train,Moderate,Moderate_0254.jpg,raw_mri\ModerateDemented\aug_36_4 (2).jpg
+train,Moderate,Moderate_0255.jpg,raw_mri\ModerateDemented\aug_38_14.jpg
+train,Moderate,Moderate_0256.jpg,raw_mri\ModerateDemented\aug_10_15 (2).jpg
+train,Moderate,Moderate_0257.jpg,raw_mri\ModerateDemented\aug_1_13 (2).jpg
+train,Moderate,Moderate_0258.jpg,raw_mri\ModerateDemented\aug_46_24 (2).jpg
+train,Moderate,Moderate_0259.jpg,raw_mri\ModerateDemented\aug_5_29.jpg
+train,Moderate,Moderate_0260.jpg,raw_mri\ModerateDemented\aug_13_30.jpg
+train,Moderate,Moderate_0261.jpg,raw_mri\ModerateDemented\aug_6_12.jpg
+train,Moderate,Moderate_0262.jpg,raw_mri\ModerateDemented\aug_11_7 (2).jpg
+train,Moderate,Moderate_0263.jpg,raw_mri\ModerateDemented\aug_32_8.jpg
+train,Moderate,Moderate_0264.jpg,raw_mri\ModerateDemented\aug_39_26 (2).jpg
+train,Moderate,Moderate_0265.jpg,raw_mri\ModerateDemented\aug_11_6 (2).jpg
+train,Moderate,Moderate_0266.jpg,raw_mri\ModerateDemented\aug_31_20 (2).jpg
+train,Moderate,Moderate_0267.jpg,raw_mri\ModerateDemented\aug_41_21 (2).jpg
+train,Moderate,Moderate_0268.jpg,raw_mri\ModerateDemented\aug_48_17 (2).jpg
+train,Moderate,Moderate_0269.jpg,raw_mri\ModerateDemented\aug_20_3 (2).jpg
+train,Moderate,Moderate_0270.jpg,raw_mri\ModerateDemented\aug_4_4 (2).jpg
+train,Moderate,Moderate_0271.jpg,raw_mri\ModerateDemented\aug_42_12 (2).jpg
+train,Moderate,Moderate_0272.jpg,raw_mri\ModerateDemented\aug_35_16.jpg
+train,Moderate,Moderate_0273.jpg,raw_mri\ModerateDemented\aug_45_3.jpg
+train,Moderate,Moderate_0274.jpg,raw_mri\ModerateDemented\aug_34_16 (2).jpg
+train,Moderate,Moderate_0275.jpg,raw_mri\ModerateDemented\aug_10_25 (2).jpg
+train,Moderate,Moderate_0276.jpg,raw_mri\ModerateDemented\aug_13_28 (2).jpg
+train,Moderate,Moderate_0277.jpg,raw_mri\ModerateDemented\aug_25_31 (2).jpg
+train,Moderate,Moderate_0278.jpg,raw_mri\ModerateDemented\aug_18_30 (2).jpg
+train,Moderate,Moderate_0279.jpg,raw_mri\ModerateDemented\5 (2).jpg
+train,Moderate,Moderate_0280.jpg,raw_mri\ModerateDemented\aug_28_20.jpg
+train,Moderate,Moderate_0281.jpg,raw_mri\ModerateDemented\aug_0_16 (2).jpg
+train,Moderate,Moderate_0282.jpg,raw_mri\ModerateDemented\aug_15_29 (2).jpg
+train,Moderate,Moderate_0283.jpg,raw_mri\ModerateDemented\aug_35_6 (2).jpg
+train,Moderate,Moderate_0284.jpg,raw_mri\ModerateDemented\aug_38_22.jpg
+train,Moderate,Moderate_0285.jpg,raw_mri\ModerateDemented\aug_1_21.jpg
+train,Moderate,Moderate_0286.jpg,raw_mri\ModerateDemented\aug_25_14 (2).jpg
+train,Moderate,Moderate_0287.jpg,raw_mri\ModerateDemented\aug_45_30 (2).jpg
+train,Moderate,Moderate_0288.jpg,raw_mri\ModerateDemented\aug_21_20.jpg
+train,Moderate,Moderate_0289.jpg,raw_mri\ModerateDemented\aug_9_32 (2).jpg
+train,Moderate,Moderate_0290.jpg,raw_mri\ModerateDemented\aug_36_16.jpg
+train,Moderate,Moderate_0291.jpg,raw_mri\ModerateDemented\aug_31_9.jpg
+train,Moderate,Moderate_0292.jpg,raw_mri\ModerateDemented\aug_38_19.jpg
+train,Moderate,Moderate_0293.jpg,raw_mri\ModerateDemented\aug_15_26.jpg
+train,Moderate,Moderate_0294.jpg,raw_mri\ModerateDemented\aug_28_19 (2).jpg
+train,Moderate,Moderate_0295.jpg,raw_mri\ModerateDemented\aug_19_15.jpg
+train,Moderate,Moderate_0296.jpg,raw_mri\ModerateDemented\aug_39_15 (2).jpg
+train,Moderate,Moderate_0297.jpg,raw_mri\ModerateDemented\aug_1_23 (2).jpg
+train,Moderate,Moderate_0298.jpg,raw_mri\ModerateDemented\aug_7_21.jpg
+train,Moderate,Moderate_0299.jpg,raw_mri\ModerateDemented\aug_24_19.jpg
+test,Moderate,Moderate_0000.jpg,raw_mri\ModerateDemented\aug_39_29 (2).jpg
+test,Moderate,Moderate_0001.jpg,raw_mri\ModerateDemented\aug_43_13.jpg
+test,Moderate,Moderate_0002.jpg,raw_mri\ModerateDemented\aug_2_19 (2).jpg
+test,Moderate,Moderate_0003.jpg,raw_mri\ModerateDemented\aug_35_28 (2).jpg
+test,Moderate,Moderate_0004.jpg,raw_mri\ModerateDemented\aug_36_17 (2).jpg
+test,Moderate,Moderate_0005.jpg,raw_mri\ModerateDemented\aug_37_9.jpg
+test,Moderate,Moderate_0006.jpg,raw_mri\ModerateDemented\6.jpg
+test,Moderate,Moderate_0007.jpg,raw_mri\ModerateDemented\aug_25_32.jpg
+test,Moderate,Moderate_0008.jpg,raw_mri\ModerateDemented\aug_29_16 (2).jpg
+test,Moderate,Moderate_0009.jpg,raw_mri\ModerateDemented\aug_40_3.jpg
+test,Moderate,Moderate_0010.jpg,raw_mri\ModerateDemented\aug_15_16 (2).jpg
+test,Moderate,Moderate_0011.jpg,raw_mri\ModerateDemented\aug_28_27 (2).jpg
+test,Moderate,Moderate_0012.jpg,raw_mri\ModerateDemented\aug_31_8 (2).jpg
+test,Moderate,Moderate_0013.jpg,raw_mri\ModerateDemented\aug_26_26.jpg
+test,Moderate,Moderate_0014.jpg,raw_mri\ModerateDemented\aug_6_17 (2).jpg
+test,Moderate,Moderate_0015.jpg,raw_mri\ModerateDemented\aug_8_20 (2).jpg
+test,Moderate,Moderate_0016.jpg,raw_mri\ModerateDemented\aug_18_22 (2).jpg
+test,Moderate,Moderate_0017.jpg,raw_mri\ModerateDemented\aug_26_16.jpg
+test,Moderate,Moderate_0018.jpg,raw_mri\ModerateDemented\aug_3_15 (2).jpg
+test,Moderate,Moderate_0019.jpg,raw_mri\ModerateDemented\aug_4_21.jpg
+test,Moderate,Moderate_0020.jpg,raw_mri\ModerateDemented\aug_21_8.jpg
+test,Moderate,Moderate_0021.jpg,raw_mri\ModerateDemented\aug_43_1.jpg
+test,Moderate,Moderate_0022.jpg,raw_mri\ModerateDemented\aug_17_5.jpg
+test,Moderate,Moderate_0023.jpg,raw_mri\ModerateDemented\aug_25_28 (2).jpg
+test,Moderate,Moderate_0024.jpg,raw_mri\ModerateDemented\aug_29_5 (2).jpg
+test,Moderate,Moderate_0025.jpg,raw_mri\ModerateDemented\aug_30_20.jpg
+test,Moderate,Moderate_0026.jpg,raw_mri\ModerateDemented\aug_23_7 (2).jpg
+test,Moderate,Moderate_0027.jpg,raw_mri\ModerateDemented\aug_20_1.jpg
+test,Moderate,Moderate_0028.jpg,raw_mri\ModerateDemented\aug_27_28 (2).jpg
+test,Moderate,Moderate_0029.jpg,raw_mri\ModerateDemented\aug_15_5.jpg
+test,Moderate,Moderate_0030.jpg,raw_mri\ModerateDemented\aug_39_13.jpg
+test,Moderate,Moderate_0031.jpg,raw_mri\ModerateDemented\aug_41_24.jpg
+test,Moderate,Moderate_0032.jpg,raw_mri\ModerateDemented\aug_8_12.jpg
+test,Moderate,Moderate_0033.jpg,raw_mri\ModerateDemented\9 (2).jpg
+test,Moderate,Moderate_0034.jpg,raw_mri\ModerateDemented\aug_25_25.jpg
+test,Moderate,Moderate_0035.jpg,raw_mri\ModerateDemented\aug_39_21.jpg
+test,Moderate,Moderate_0036.jpg,raw_mri\ModerateDemented\aug_20_20 (2).jpg
+test,Moderate,Moderate_0037.jpg,raw_mri\ModerateDemented\aug_41_30.jpg
+test,Moderate,Moderate_0038.jpg,raw_mri\ModerateDemented\aug_48_14.jpg
+test,Moderate,Moderate_0039.jpg,raw_mri\ModerateDemented\aug_14_4.jpg
+test,Moderate,Moderate_0040.jpg,raw_mri\ModerateDemented\aug_12_2 (2).jpg
+test,Moderate,Moderate_0041.jpg,raw_mri\ModerateDemented\aug_29_26.jpg
+test,Moderate,Moderate_0042.jpg,raw_mri\ModerateDemented\aug_3_12 (2).jpg
+test,Moderate,Moderate_0043.jpg,raw_mri\ModerateDemented\aug_41_17 (2).jpg
+test,Moderate,Moderate_0044.jpg,raw_mri\ModerateDemented\aug_19_21 (2).jpg
+test,Moderate,Moderate_0045.jpg,raw_mri\ModerateDemented\aug_19_30.jpg
+test,Moderate,Moderate_0046.jpg,raw_mri\ModerateDemented\28.jpg
+test,Moderate,Moderate_0047.jpg,raw_mri\ModerateDemented\aug_10_28.jpg
+test,Moderate,Moderate_0048.jpg,raw_mri\ModerateDemented\aug_25_21 (2).jpg
+test,Moderate,Moderate_0049.jpg,raw_mri\ModerateDemented\aug_26_28.jpg
+test,Moderate,Moderate_0050.jpg,raw_mri\ModerateDemented\aug_32_7 (2).jpg
+test,Moderate,Moderate_0051.jpg,raw_mri\ModerateDemented\aug_39_32 (2).jpg
+test,Moderate,Moderate_0052.jpg,raw_mri\ModerateDemented\aug_39_10 (2).jpg
+test,Moderate,Moderate_0053.jpg,raw_mri\ModerateDemented\aug_33_22.jpg
+test,Moderate,Moderate_0054.jpg,raw_mri\ModerateDemented\aug_26_24 (2).jpg
+test,Moderate,Moderate_0055.jpg,raw_mri\ModerateDemented\aug_27_19.jpg
+test,Moderate,Moderate_0056.jpg,raw_mri\ModerateDemented\aug_4_3 (2).jpg
+test,Moderate,Moderate_0057.jpg,raw_mri\ModerateDemented\aug_21_15 (2).jpg
+test,Moderate,Moderate_0058.jpg,raw_mri\ModerateDemented\aug_21_16.jpg
+test,Moderate,Moderate_0059.jpg,raw_mri\ModerateDemented\aug_41_9 (2).jpg
+test,Moderate,Moderate_0060.jpg,raw_mri\ModerateDemented\aug_43_27 (2).jpg
+test,Moderate,Moderate_0061.jpg,raw_mri\ModerateDemented\aug_42_14.jpg
+test,Moderate,Moderate_0062.jpg,raw_mri\ModerateDemented\aug_11_24 (2).jpg
+test,Moderate,Moderate_0063.jpg,raw_mri\ModerateDemented\aug_17_17 (2).jpg
+test,Moderate,Moderate_0064.jpg,raw_mri\ModerateDemented\aug_39_21 (2).jpg
+test,Moderate,Moderate_0065.jpg,raw_mri\ModerateDemented\aug_26_4 (2).jpg
+test,Moderate,Moderate_0066.jpg,raw_mri\ModerateDemented\4 (2).jpg
+test,Moderate,Moderate_0067.jpg,raw_mri\ModerateDemented\aug_20_11.jpg
+test,Moderate,Moderate_0068.jpg,raw_mri\ModerateDemented\aug_28_2.jpg
+test,Moderate,Moderate_0069.jpg,raw_mri\ModerateDemented\aug_9_10.jpg
+test,Moderate,Moderate_0070.jpg,raw_mri\ModerateDemented\aug_32_6 (2).jpg
+test,Moderate,Moderate_0071.jpg,raw_mri\ModerateDemented\aug_23_31 (2).jpg
+test,Moderate,Moderate_0072.jpg,raw_mri\ModerateDemented\aug_25_25 (2).jpg
+test,Moderate,Moderate_0073.jpg,raw_mri\ModerateDemented\aug_45_2.jpg
+test,Moderate,Moderate_0074.jpg,raw_mri\ModerateDemented\aug_46_20 (2).jpg
+test,Moderate,Moderate_0075.jpg,raw_mri\ModerateDemented\aug_48_16.jpg
+test,Moderate,Moderate_0076.jpg,raw_mri\ModerateDemented\aug_8_14 (2).jpg
+test,Moderate,Moderate_0077.jpg,raw_mri\ModerateDemented\aug_21_30 (2).jpg
+test,Moderate,Moderate_0078.jpg,raw_mri\ModerateDemented\aug_14_14.jpg
+test,Moderate,Moderate_0079.jpg,raw_mri\ModerateDemented\aug_26_14.jpg
+test,Moderate,Moderate_0080.jpg,raw_mri\ModerateDemented\aug_12_8 (2).jpg
+test,Moderate,Moderate_0081.jpg,raw_mri\ModerateDemented\aug_18_12 (2).jpg
+test,Moderate,Moderate_0082.jpg,raw_mri\ModerateDemented\aug_29_32.jpg
+test,Moderate,Moderate_0083.jpg,raw_mri\ModerateDemented\aug_48_15.jpg
+test,Moderate,Moderate_0084.jpg,raw_mri\ModerateDemented\aug_24_25.jpg
+test,Moderate,Moderate_0085.jpg,raw_mri\ModerateDemented\aug_28_31.jpg
+test,Moderate,Moderate_0086.jpg,raw_mri\ModerateDemented\aug_20_11 (2).jpg
+test,Moderate,Moderate_0087.jpg,raw_mri\ModerateDemented\25.jpg
+test,Moderate,Moderate_0088.jpg,raw_mri\ModerateDemented\aug_21_11.jpg
+test,Moderate,Moderate_0089.jpg,raw_mri\ModerateDemented\aug_26_18 (2).jpg
+test,Moderate,Moderate_0090.jpg,raw_mri\ModerateDemented\aug_34_7 (2).jpg
+test,Moderate,Moderate_0091.jpg,raw_mri\ModerateDemented\aug_12_17 (2).jpg
+test,Moderate,Moderate_0092.jpg,raw_mri\ModerateDemented\aug_33_1 (2).jpg
+test,Moderate,Moderate_0093.jpg,raw_mri\ModerateDemented\aug_27_30.jpg
+test,Moderate,Moderate_0094.jpg,raw_mri\ModerateDemented\aug_8_28.jpg
+test,Moderate,Moderate_0095.jpg,raw_mri\ModerateDemented\aug_2_3 (2).jpg
+test,Moderate,Moderate_0096.jpg,raw_mri\ModerateDemented\aug_4_26 (2).jpg
+test,Moderate,Moderate_0097.jpg,raw_mri\ModerateDemented\aug_18_15 (2).jpg
+test,Moderate,Moderate_0098.jpg,raw_mri\ModerateDemented\aug_34_24 (2).jpg
+test,Moderate,Moderate_0099.jpg,raw_mri\ModerateDemented\aug_19_19.jpg
+train,Non,Non_0000.jpg,raw_mri\NonDemented\15 (57).jpg
+train,Non,Non_0001.jpg,raw_mri\NonDemented\18 (80).jpg
+train,Non,Non_0002.jpg,raw_mri\NonDemented\14 (30).jpg
+train,Non,Non_0003.jpg,raw_mri\NonDemented\26 (29).jpg
+train,Non,Non_0004.jpg,raw_mri\NonDemented\5 (95).jpg
+train,Non,Non_0005.jpg,raw_mri\NonDemented\10 (44).jpg
+train,Non,Non_0006.jpg,raw_mri\NonDemented\15 (11).jpg
+train,Non,Non_0007.jpg,raw_mri\NonDemented\29 (69).jpg
+train,Non,Non_0008.jpg,raw_mri\NonDemented\7.jpg
+train,Non,Non_0009.jpg,raw_mri\NonDemented\15 (75).jpg
+train,Non,Non_0010.jpg,raw_mri\NonDemented\32 (19).jpg
+train,Non,Non_0011.jpg,raw_mri\NonDemented\11 (93).jpg
+train,Non,Non_0012.jpg,raw_mri\NonDemented\14 (53).jpg
+train,Non,Non_0013.jpg,raw_mri\NonDemented\4 (29).jpg
+train,Non,Non_0014.jpg,raw_mri\NonDemented\30 (12).jpg
+train,Non,Non_0015.jpg,raw_mri\NonDemented\12 (9).jpg
+train,Non,Non_0016.jpg,raw_mri\NonDemented\15 (91).jpg
+train,Non,Non_0017.jpg,raw_mri\NonDemented\1 (83).jpg
+train,Non,Non_0018.jpg,raw_mri\NonDemented\30 (99).jpg
+train,Non,Non_0019.jpg,raw_mri\NonDemented\3 (24).jpg
+train,Non,Non_0020.jpg,raw_mri\NonDemented\27 (71).jpg
+train,Non,Non_0021.jpg,raw_mri\NonDemented\18 (97).jpg
+train,Non,Non_0022.jpg,raw_mri\NonDemented\1 (25).jpg
+train,Non,Non_0023.jpg,raw_mri\NonDemented\26 (40).jpg
+train,Non,Non_0024.jpg,raw_mri\NonDemented\28 (60).jpg
+train,Non,Non_0025.jpg,raw_mri\NonDemented\1 (67).jpg
+train,Non,Non_0026.jpg,raw_mri\NonDemented\26 (79).jpg
+train,Non,Non_0027.jpg,raw_mri\NonDemented\31 (77).jpg
+train,Non,Non_0028.jpg,raw_mri\NonDemented\14.jpg
+train,Non,Non_0029.jpg,raw_mri\NonDemented\14 (47).jpg
+train,Non,Non_0030.jpg,raw_mri\NonDemented\10 (47).jpg
+train,Non,Non_0031.jpg,raw_mri\NonDemented\32 (82).jpg
+train,Non,Non_0032.jpg,raw_mri\NonDemented\5 (97).jpg
+train,Non,Non_0033.jpg,raw_mri\NonDemented\31 (29).jpg
+train,Non,Non_0034.jpg,raw_mri\NonDemented\16 (88).jpg
+train,Non,Non_0035.jpg,raw_mri\NonDemented\5 (59).jpg
+train,Non,Non_0036.jpg,raw_mri\NonDemented\17 (97).jpg
+train,Non,Non_0037.jpg,raw_mri\NonDemented\28 (8).jpg
+train,Non,Non_0038.jpg,raw_mri\NonDemented\28 (26).jpg
+train,Non,Non_0039.jpg,raw_mri\NonDemented\6 (30).jpg
+train,Non,Non_0040.jpg,raw_mri\NonDemented\21 (5).jpg
+train,Non,Non_0041.jpg,raw_mri\NonDemented\19 (29).jpg
+train,Non,Non_0042.jpg,raw_mri\NonDemented\10 (7).jpg
+train,Non,Non_0043.jpg,raw_mri\NonDemented\29 (12).jpg
+train,Non,Non_0044.jpg,raw_mri\NonDemented\17 (14).jpg
+train,Non,Non_0045.jpg,raw_mri\NonDemented\25 (27).jpg
+train,Non,Non_0046.jpg,raw_mri\NonDemented\13 (34).jpg
+train,Non,Non_0047.jpg,raw_mri\NonDemented\25 (80).jpg
+train,Non,Non_0048.jpg,raw_mri\NonDemented\25 (13).jpg
+train,Non,Non_0049.jpg,raw_mri\NonDemented\2 (18).jpg
+train,Non,Non_0050.jpg,raw_mri\NonDemented\31 (72).jpg
+train,Non,Non_0051.jpg,raw_mri\NonDemented\32 (73).jpg
+train,Non,Non_0052.jpg,raw_mri\NonDemented\23 (5).jpg
+train,Non,Non_0053.jpg,raw_mri\NonDemented\16 (52).jpg
+train,Non,Non_0054.jpg,raw_mri\NonDemented\23 (35).jpg
+train,Non,Non_0055.jpg,raw_mri\NonDemented\13 (38).jpg
+train,Non,Non_0056.jpg,raw_mri\NonDemented\4 (96).jpg
+train,Non,Non_0057.jpg,raw_mri\NonDemented\26 (76).jpg
+train,Non,Non_0058.jpg,raw_mri\NonDemented\25 (98).jpg
+train,Non,Non_0059.jpg,raw_mri\NonDemented\10 (100).jpg
+train,Non,Non_0060.jpg,raw_mri\NonDemented\13 (91).jpg
+train,Non,Non_0061.jpg,raw_mri\NonDemented\8 (67).jpg
+train,Non,Non_0062.jpg,raw_mri\NonDemented\16 (41).jpg
+train,Non,Non_0063.jpg,raw_mri\NonDemented\21 (42).jpg
+train,Non,Non_0064.jpg,raw_mri\NonDemented\18 (37).jpg
+train,Non,Non_0065.jpg,raw_mri\NonDemented\16 (18).jpg
+train,Non,Non_0066.jpg,raw_mri\NonDemented\19 (66).jpg
+train,Non,Non_0067.jpg,raw_mri\NonDemented\20 (89).jpg
+train,Non,Non_0068.jpg,raw_mri\NonDemented\27 (47).jpg
+train,Non,Non_0069.jpg,raw_mri\NonDemented\9 (49).jpg
+train,Non,Non_0070.jpg,raw_mri\NonDemented\10 (72).jpg
+train,Non,Non_0071.jpg,raw_mri\NonDemented\10 (91).jpg
+train,Non,Non_0072.jpg,raw_mri\NonDemented\31.jpg
+train,Non,Non_0073.jpg,raw_mri\NonDemented\31 (98).jpg
+train,Non,Non_0074.jpg,raw_mri\NonDemented\4 (6).jpg
+train,Non,Non_0075.jpg,raw_mri\NonDemented\9 (75).jpg
+train,Non,Non_0076.jpg,raw_mri\NonDemented\10 (10).jpg
+train,Non,Non_0077.jpg,raw_mri\NonDemented\10 (93).jpg
+train,Non,Non_0078.jpg,raw_mri\NonDemented\18 (6).jpg
+train,Non,Non_0079.jpg,raw_mri\NonDemented\3 (69).jpg
+train,Non,Non_0080.jpg,raw_mri\NonDemented\25 (42).jpg
+train,Non,Non_0081.jpg,raw_mri\NonDemented\25 (86).jpg
+train,Non,Non_0082.jpg,raw_mri\NonDemented\10 (46).jpg
+train,Non,Non_0083.jpg,raw_mri\NonDemented\26 (93).jpg
+train,Non,Non_0084.jpg,raw_mri\NonDemented\2 (51).jpg
+train,Non,Non_0085.jpg,raw_mri\NonDemented\15 (4).jpg
+train,Non,Non_0086.jpg,raw_mri\NonDemented\21 (23).jpg
+train,Non,Non_0087.jpg,raw_mri\NonDemented\19 (83).jpg
+train,Non,Non_0088.jpg,raw_mri\NonDemented\17 (42).jpg
+train,Non,Non_0089.jpg,raw_mri\NonDemented\19 (41).jpg
+train,Non,Non_0090.jpg,raw_mri\NonDemented\2 (82).jpg
+train,Non,Non_0091.jpg,raw_mri\NonDemented\24 (9).jpg
+train,Non,Non_0092.jpg,raw_mri\NonDemented\18 (62).jpg
+train,Non,Non_0093.jpg,raw_mri\NonDemented\1 (73).jpg
+train,Non,Non_0094.jpg,raw_mri\NonDemented\1 (90).jpg
+train,Non,Non_0095.jpg,raw_mri\NonDemented\19 (34).jpg
+train,Non,Non_0096.jpg,raw_mri\NonDemented\5 (46).jpg
+train,Non,Non_0097.jpg,raw_mri\NonDemented\31 (92).jpg
+train,Non,Non_0098.jpg,raw_mri\NonDemented\28 (27).jpg
+train,Non,Non_0099.jpg,raw_mri\NonDemented\29 (78).jpg
+train,Non,Non_0100.jpg,raw_mri\NonDemented\15 (41).jpg
+train,Non,Non_0101.jpg,raw_mri\NonDemented\3 (89).jpg
+train,Non,Non_0102.jpg,raw_mri\NonDemented\1 (82).jpg
+train,Non,Non_0103.jpg,raw_mri\NonDemented\7 (2).jpg
+train,Non,Non_0104.jpg,raw_mri\NonDemented\6 (45).jpg
+train,Non,Non_0105.jpg,raw_mri\NonDemented\9 (37).jpg
+train,Non,Non_0106.jpg,raw_mri\NonDemented\5 (49).jpg
+train,Non,Non_0107.jpg,raw_mri\NonDemented\7 (35).jpg
+train,Non,Non_0108.jpg,raw_mri\NonDemented\28 (36).jpg
+train,Non,Non_0109.jpg,raw_mri\NonDemented\12 (26).jpg
+train,Non,Non_0110.jpg,raw_mri\NonDemented\27 (23).jpg
+train,Non,Non_0111.jpg,raw_mri\NonDemented\20 (26).jpg
+train,Non,Non_0112.jpg,raw_mri\NonDemented\22 (75).jpg
+train,Non,Non_0113.jpg,raw_mri\NonDemented\21 (26).jpg
+train,Non,Non_0114.jpg,raw_mri\NonDemented\32 (94).jpg
+train,Non,Non_0115.jpg,raw_mri\NonDemented\27 (7).jpg
+train,Non,Non_0116.jpg,raw_mri\NonDemented\24 (50).jpg
+train,Non,Non_0117.jpg,raw_mri\NonDemented\7 (34).jpg
+train,Non,Non_0118.jpg,raw_mri\NonDemented\4 (62).jpg
+train,Non,Non_0119.jpg,raw_mri\NonDemented\32 (20).jpg
+train,Non,Non_0120.jpg,raw_mri\NonDemented\10 (95).jpg
+train,Non,Non_0121.jpg,raw_mri\NonDemented\14 (87).jpg
+train,Non,Non_0122.jpg,raw_mri\NonDemented\6 (31).jpg
+train,Non,Non_0123.jpg,raw_mri\NonDemented\22 (66).jpg
+train,Non,Non_0124.jpg,raw_mri\NonDemented\21 (49).jpg
+train,Non,Non_0125.jpg,raw_mri\NonDemented\32 (90).jpg
+train,Non,Non_0126.jpg,raw_mri\NonDemented\17 (80).jpg
+train,Non,Non_0127.jpg,raw_mri\NonDemented\24 (74).jpg
+train,Non,Non_0128.jpg,raw_mri\NonDemented\32 (26).jpg
+train,Non,Non_0129.jpg,raw_mri\NonDemented\17 (36).jpg
+train,Non,Non_0130.jpg,raw_mri\NonDemented\10 (13).jpg
+train,Non,Non_0131.jpg,raw_mri\NonDemented\30 (60).jpg
+train,Non,Non_0132.jpg,raw_mri\NonDemented\30 (49).jpg
+train,Non,Non_0133.jpg,raw_mri\NonDemented\4 (84).jpg
+train,Non,Non_0134.jpg,raw_mri\NonDemented\19 (72).jpg
+train,Non,Non_0135.jpg,raw_mri\NonDemented\15 (46).jpg
+train,Non,Non_0136.jpg,raw_mri\NonDemented\29 (80).jpg
+train,Non,Non_0137.jpg,raw_mri\NonDemented\26 (12).jpg
+train,Non,Non_0138.jpg,raw_mri\NonDemented\18 (34).jpg
+train,Non,Non_0139.jpg,raw_mri\NonDemented\18 (87).jpg
+train,Non,Non_0140.jpg,raw_mri\NonDemented\13 (14).jpg
+train,Non,Non_0141.jpg,raw_mri\NonDemented\30 (76).jpg
+train,Non,Non_0142.jpg,raw_mri\NonDemented\23 (2).jpg
+train,Non,Non_0143.jpg,raw_mri\NonDemented\25 (87).jpg
+train,Non,Non_0144.jpg,raw_mri\NonDemented\21 (97).jpg
+train,Non,Non_0145.jpg,raw_mri\NonDemented\20 (38).jpg
+train,Non,Non_0146.jpg,raw_mri\NonDemented\2 (12).jpg
+train,Non,Non_0147.jpg,raw_mri\NonDemented\8 (27).jpg
+train,Non,Non_0148.jpg,raw_mri\NonDemented\7 (39).jpg
+train,Non,Non_0149.jpg,raw_mri\NonDemented\6 (20).jpg
+train,Non,Non_0150.jpg,raw_mri\NonDemented\1 (100).jpg
+train,Non,Non_0151.jpg,raw_mri\NonDemented\23 (34).jpg
+train,Non,Non_0152.jpg,raw_mri\NonDemented\2 (46).jpg
+train,Non,Non_0153.jpg,raw_mri\NonDemented\23 (25).jpg
+train,Non,Non_0154.jpg,raw_mri\NonDemented\5 (45).jpg
+train,Non,Non_0155.jpg,raw_mri\NonDemented\19 (46).jpg
+train,Non,Non_0156.jpg,raw_mri\NonDemented\22 (3).jpg
+train,Non,Non_0157.jpg,raw_mri\NonDemented\23 (53).jpg
+train,Non,Non_0158.jpg,raw_mri\NonDemented\13 (100).jpg
+train,Non,Non_0159.jpg,raw_mri\NonDemented\12 (59).jpg
+train,Non,Non_0160.jpg,raw_mri\NonDemented\14 (78).jpg
+train,Non,Non_0161.jpg,raw_mri\NonDemented\21 (95).jpg
+train,Non,Non_0162.jpg,raw_mri\NonDemented\16 (31).jpg
+train,Non,Non_0163.jpg,raw_mri\NonDemented\5 (40).jpg
+train,Non,Non_0164.jpg,raw_mri\NonDemented\26 (20).jpg
+train,Non,Non_0165.jpg,raw_mri\NonDemented\29 (76).jpg
+train,Non,Non_0166.jpg,raw_mri\NonDemented\30 (55).jpg
+train,Non,Non_0167.jpg,raw_mri\NonDemented\9 (78).jpg
+train,Non,Non_0168.jpg,raw_mri\NonDemented\11 (79).jpg
+train,Non,Non_0169.jpg,raw_mri\NonDemented\12 (77).jpg
+train,Non,Non_0170.jpg,raw_mri\NonDemented\12 (67).jpg
+train,Non,Non_0171.jpg,raw_mri\NonDemented\12 (90).jpg
+train,Non,Non_0172.jpg,raw_mri\NonDemented\17 (89).jpg
+train,Non,Non_0173.jpg,raw_mri\NonDemented\3 (82).jpg
+train,Non,Non_0174.jpg,raw_mri\NonDemented\20 (20).jpg
+train,Non,Non_0175.jpg,raw_mri\NonDemented\7 (97).jpg
+train,Non,Non_0176.jpg,raw_mri\NonDemented\2 (33).jpg
+train,Non,Non_0177.jpg,raw_mri\NonDemented\1 (34).jpg
+train,Non,Non_0178.jpg,raw_mri\NonDemented\29 (63).jpg
+train,Non,Non_0179.jpg,raw_mri\NonDemented\10 (25).jpg
+train,Non,Non_0180.jpg,raw_mri\NonDemented\28 (57).jpg
+train,Non,Non_0181.jpg,raw_mri\NonDemented\28 (92).jpg
+train,Non,Non_0182.jpg,raw_mri\NonDemented\17 (88).jpg
+train,Non,Non_0183.jpg,raw_mri\NonDemented\30 (57).jpg
+train,Non,Non_0184.jpg,raw_mri\NonDemented\22 (82).jpg
+train,Non,Non_0185.jpg,raw_mri\NonDemented\32 (39).jpg
+train,Non,Non_0186.jpg,raw_mri\NonDemented\10 (38).jpg
+train,Non,Non_0187.jpg,raw_mri\NonDemented\32 (62).jpg
+train,Non,Non_0188.jpg,raw_mri\NonDemented\32 (40).jpg
+train,Non,Non_0189.jpg,raw_mri\NonDemented\19 (12).jpg
+train,Non,Non_0190.jpg,raw_mri\NonDemented\16 (74).jpg
+train,Non,Non_0191.jpg,raw_mri\NonDemented\12 (2).jpg
+train,Non,Non_0192.jpg,raw_mri\NonDemented\30 (64).jpg
+train,Non,Non_0193.jpg,raw_mri\NonDemented\7 (5).jpg
+train,Non,Non_0194.jpg,raw_mri\NonDemented\12 (96).jpg
+train,Non,Non_0195.jpg,raw_mri\NonDemented\8 (44).jpg
+train,Non,Non_0196.jpg,raw_mri\NonDemented\20 (49).jpg
+train,Non,Non_0197.jpg,raw_mri\NonDemented\3 (6).jpg
+train,Non,Non_0198.jpg,raw_mri\NonDemented\7 (20).jpg
+train,Non,Non_0199.jpg,raw_mri\NonDemented\14 (33).jpg
+train,Non,Non_0200.jpg,raw_mri\NonDemented\30 (45).jpg
+train,Non,Non_0201.jpg,raw_mri\NonDemented\30.jpg
+train,Non,Non_0202.jpg,raw_mri\NonDemented\27 (3).jpg
+train,Non,Non_0203.jpg,raw_mri\NonDemented\25 (29).jpg
+train,Non,Non_0204.jpg,raw_mri\NonDemented\32 (81).jpg
+train,Non,Non_0205.jpg,raw_mri\NonDemented\24 (52).jpg
+train,Non,Non_0206.jpg,raw_mri\NonDemented\24 (15).jpg
+train,Non,Non_0207.jpg,raw_mri\NonDemented\13 (53).jpg
+train,Non,Non_0208.jpg,raw_mri\NonDemented\3 (49).jpg
+train,Non,Non_0209.jpg,raw_mri\NonDemented\12 (86).jpg
+train,Non,Non_0210.jpg,raw_mri\NonDemented\30 (17).jpg
+train,Non,Non_0211.jpg,raw_mri\NonDemented\5 (2).jpg
+train,Non,Non_0212.jpg,raw_mri\NonDemented\25 (15).jpg
+train,Non,Non_0213.jpg,raw_mri\NonDemented\24 (48).jpg
+train,Non,Non_0214.jpg,raw_mri\NonDemented\1 (20).jpg
+train,Non,Non_0215.jpg,raw_mri\NonDemented\26 (28).jpg
+train,Non,Non_0216.jpg,raw_mri\NonDemented\32 (78).jpg
+train,Non,Non_0217.jpg,raw_mri\NonDemented\31 (96).jpg
+train,Non,Non_0218.jpg,raw_mri\NonDemented\27 (74).jpg
+train,Non,Non_0219.jpg,raw_mri\NonDemented\7 (58).jpg
+train,Non,Non_0220.jpg,raw_mri\NonDemented\17 (19).jpg
+train,Non,Non_0221.jpg,raw_mri\NonDemented\17 (77).jpg
+train,Non,Non_0222.jpg,raw_mri\NonDemented\5 (99).jpg
+train,Non,Non_0223.jpg,raw_mri\NonDemented\17 (50).jpg
+train,Non,Non_0224.jpg,raw_mri\NonDemented\12 (45).jpg
+train,Non,Non_0225.jpg,raw_mri\NonDemented\23 (67).jpg
+train,Non,Non_0226.jpg,raw_mri\NonDemented\4 (14).jpg
+train,Non,Non_0227.jpg,raw_mri\NonDemented\20 (96).jpg
+train,Non,Non_0228.jpg,raw_mri\NonDemented\31 (11).jpg
+train,Non,Non_0229.jpg,raw_mri\NonDemented\16 (34).jpg
+train,Non,Non_0230.jpg,raw_mri\NonDemented\28 (76).jpg
+train,Non,Non_0231.jpg,raw_mri\NonDemented\1 (3).jpg
+train,Non,Non_0232.jpg,raw_mri\NonDemented\18 (7).jpg
+train,Non,Non_0233.jpg,raw_mri\NonDemented\9 (70).jpg
+train,Non,Non_0234.jpg,raw_mri\NonDemented\1 (75).jpg
+train,Non,Non_0235.jpg,raw_mri\NonDemented\20 (91).jpg
+train,Non,Non_0236.jpg,raw_mri\NonDemented\20 (79).jpg
+train,Non,Non_0237.jpg,raw_mri\NonDemented\13 (8).jpg
+train,Non,Non_0238.jpg,raw_mri\NonDemented\21 (64).jpg
+train,Non,Non_0239.jpg,raw_mri\NonDemented\25 (4).jpg
+train,Non,Non_0240.jpg,raw_mri\NonDemented\21 (8).jpg
+train,Non,Non_0241.jpg,raw_mri\NonDemented\4 (68).jpg
+train,Non,Non_0242.jpg,raw_mri\NonDemented\16 (78).jpg
+train,Non,Non_0243.jpg,raw_mri\NonDemented\26 (64).jpg
+train,Non,Non_0244.jpg,raw_mri\NonDemented\30 (61).jpg
+train,Non,Non_0245.jpg,raw_mri\NonDemented\25 (96).jpg
+train,Non,Non_0246.jpg,raw_mri\NonDemented\27 (27).jpg
+train,Non,Non_0247.jpg,raw_mri\NonDemented\4 (36).jpg
+train,Non,Non_0248.jpg,raw_mri\NonDemented\28 (80).jpg
+train,Non,Non_0249.jpg,raw_mri\NonDemented\27 (92).jpg
+train,Non,Non_0250.jpg,raw_mri\NonDemented\21 (56).jpg
+train,Non,Non_0251.jpg,raw_mri\NonDemented\27 (98).jpg
+train,Non,Non_0252.jpg,raw_mri\NonDemented\9 (39).jpg
+train,Non,Non_0253.jpg,raw_mri\NonDemented\14 (18).jpg
+train,Non,Non_0254.jpg,raw_mri\NonDemented\29 (24).jpg
+train,Non,Non_0255.jpg,raw_mri\NonDemented\3 (31).jpg
+train,Non,Non_0256.jpg,raw_mri\NonDemented\29 (28).jpg
+train,Non,Non_0257.jpg,raw_mri\NonDemented\18 (90).jpg
+train,Non,Non_0258.jpg,raw_mri\NonDemented\22 (91).jpg
+train,Non,Non_0259.jpg,raw_mri\NonDemented\8 (47).jpg
+train,Non,Non_0260.jpg,raw_mri\NonDemented\23 (41).jpg
+train,Non,Non_0261.jpg,raw_mri\NonDemented\22 (44).jpg
+train,Non,Non_0262.jpg,raw_mri\NonDemented\22 (41).jpg
+train,Non,Non_0263.jpg,raw_mri\NonDemented\4 (99).jpg
+train,Non,Non_0264.jpg,raw_mri\NonDemented\29 (18).jpg
+train,Non,Non_0265.jpg,raw_mri\NonDemented\16 (66).jpg
+train,Non,Non_0266.jpg,raw_mri\NonDemented\16 (75).jpg
+train,Non,Non_0267.jpg,raw_mri\NonDemented\22 (14).jpg
+train,Non,Non_0268.jpg,raw_mri\NonDemented\15 (7).jpg
+train,Non,Non_0269.jpg,raw_mri\NonDemented\30 (87).jpg
+train,Non,Non_0270.jpg,raw_mri\NonDemented\9 (56).jpg
+train,Non,Non_0271.jpg,raw_mri\NonDemented\29 (81).jpg
+train,Non,Non_0272.jpg,raw_mri\NonDemented\12 (21).jpg
+train,Non,Non_0273.jpg,raw_mri\NonDemented\25 (58).jpg
+train,Non,Non_0274.jpg,raw_mri\NonDemented\3 (75).jpg
+train,Non,Non_0275.jpg,raw_mri\NonDemented\7 (86).jpg
+train,Non,Non_0276.jpg,raw_mri\NonDemented\29 (15).jpg
+train,Non,Non_0277.jpg,raw_mri\NonDemented\29 (67).jpg
+train,Non,Non_0278.jpg,raw_mri\NonDemented\20 (92).jpg
+train,Non,Non_0279.jpg,raw_mri\NonDemented\29 (10).jpg
+train,Non,Non_0280.jpg,raw_mri\NonDemented\1 (38).jpg
+train,Non,Non_0281.jpg,raw_mri\NonDemented\30 (90).jpg
+train,Non,Non_0282.jpg,raw_mri\NonDemented\11 (88).jpg
+train,Non,Non_0283.jpg,raw_mri\NonDemented\14 (68).jpg
+train,Non,Non_0284.jpg,raw_mri\NonDemented\12 (15).jpg
+train,Non,Non_0285.jpg,raw_mri\NonDemented\24 (85).jpg
+train,Non,Non_0286.jpg,raw_mri\NonDemented\8 (95).jpg
+train,Non,Non_0287.jpg,raw_mri\NonDemented\1 (26).jpg
+train,Non,Non_0288.jpg,raw_mri\NonDemented\24 (88).jpg
+train,Non,Non_0289.jpg,raw_mri\NonDemented\24 (87).jpg
+train,Non,Non_0290.jpg,raw_mri\NonDemented\22 (42).jpg
+train,Non,Non_0291.jpg,raw_mri\NonDemented\11 (20).jpg
+train,Non,Non_0292.jpg,raw_mri\NonDemented\32 (37).jpg
+train,Non,Non_0293.jpg,raw_mri\NonDemented\1 (57).jpg
+train,Non,Non_0294.jpg,raw_mri\NonDemented\9 (2).jpg
+train,Non,Non_0295.jpg,raw_mri\NonDemented\25 (72).jpg
+train,Non,Non_0296.jpg,raw_mri\NonDemented\14 (37).jpg
+train,Non,Non_0297.jpg,raw_mri\NonDemented\19 (44).jpg
+train,Non,Non_0298.jpg,raw_mri\NonDemented\5 (55).jpg
+train,Non,Non_0299.jpg,raw_mri\NonDemented\28 (63).jpg
+test,Non,Non_0000.jpg,raw_mri\NonDemented\28 (94).jpg
+test,Non,Non_0001.jpg,raw_mri\NonDemented\20 (5).jpg
+test,Non,Non_0002.jpg,raw_mri\NonDemented\17 (20).jpg
+test,Non,Non_0003.jpg,raw_mri\NonDemented\26 (27).jpg
+test,Non,Non_0004.jpg,raw_mri\NonDemented\17 (15).jpg
+test,Non,Non_0005.jpg,raw_mri\NonDemented\3 (2).jpg
+test,Non,Non_0006.jpg,raw_mri\NonDemented\23 (4).jpg
+test,Non,Non_0007.jpg,raw_mri\NonDemented\25 (11).jpg
+test,Non,Non_0008.jpg,raw_mri\NonDemented\18 (13).jpg
+test,Non,Non_0009.jpg,raw_mri\NonDemented\17 (8).jpg
+test,Non,Non_0010.jpg,raw_mri\NonDemented\6 (48).jpg
+test,Non,Non_0011.jpg,raw_mri\NonDemented\1 (2).jpg
+test,Non,Non_0012.jpg,raw_mri\NonDemented\9 (73).jpg
+test,Non,Non_0013.jpg,raw_mri\NonDemented\32 (53).jpg
+test,Non,Non_0014.jpg,raw_mri\NonDemented\8 (59).jpg
+test,Non,Non_0015.jpg,raw_mri\NonDemented\22 (63).jpg
+test,Non,Non_0016.jpg,raw_mri\NonDemented\2 (63).jpg
+test,Non,Non_0017.jpg,raw_mri\NonDemented\21 (27).jpg
+test,Non,Non_0018.jpg,raw_mri\NonDemented\17 (23).jpg
+test,Non,Non_0019.jpg,raw_mri\NonDemented\14 (25).jpg
+test,Non,Non_0020.jpg,raw_mri\NonDemented\13 (25).jpg
+test,Non,Non_0021.jpg,raw_mri\NonDemented\3 (21).jpg
+test,Non,Non_0022.jpg,raw_mri\NonDemented\8 (83).jpg
+test,Non,Non_0023.jpg,raw_mri\NonDemented\5 (29).jpg
+test,Non,Non_0024.jpg,raw_mri\NonDemented\32 (10).jpg
+test,Non,Non_0025.jpg,raw_mri\NonDemented\8 (65).jpg
+test,Non,Non_0026.jpg,raw_mri\NonDemented\23 (83).jpg
+test,Non,Non_0027.jpg,raw_mri\NonDemented\2 (59).jpg
+test,Non,Non_0028.jpg,raw_mri\NonDemented\27 (25).jpg
+test,Non,Non_0029.jpg,raw_mri\NonDemented\3 (95).jpg
+test,Non,Non_0030.jpg,raw_mri\NonDemented\1 (16).jpg
+test,Non,Non_0031.jpg,raw_mri\NonDemented\1 (72).jpg
+test,Non,Non_0032.jpg,raw_mri\NonDemented\4 (26).jpg
+test,Non,Non_0033.jpg,raw_mri\NonDemented\27 (24).jpg
+test,Non,Non_0034.jpg,raw_mri\NonDemented\31 (49).jpg
+test,Non,Non_0035.jpg,raw_mri\NonDemented\20.jpg
+test,Non,Non_0036.jpg,raw_mri\NonDemented\31 (9).jpg
+test,Non,Non_0037.jpg,raw_mri\NonDemented\17 (18).jpg
+test,Non,Non_0038.jpg,raw_mri\NonDemented\16 (90).jpg
+test,Non,Non_0039.jpg,raw_mri\NonDemented\30 (4).jpg
+test,Non,Non_0040.jpg,raw_mri\NonDemented\11 (54).jpg
+test,Non,Non_0041.jpg,raw_mri\NonDemented\19 (77).jpg
+test,Non,Non_0042.jpg,raw_mri\NonDemented\4 (90).jpg
+test,Non,Non_0043.jpg,raw_mri\NonDemented\32 (36).jpg
+test,Non,Non_0044.jpg,raw_mri\NonDemented\4 (66).jpg
+test,Non,Non_0045.jpg,raw_mri\NonDemented\26 (52).jpg
+test,Non,Non_0046.jpg,raw_mri\NonDemented\16 (96).jpg
+test,Non,Non_0047.jpg,raw_mri\NonDemented\22 (69).jpg
+test,Non,Non_0048.jpg,raw_mri\NonDemented\5 (10).jpg
+test,Non,Non_0049.jpg,raw_mri\NonDemented\27 (76).jpg
+test,Non,Non_0050.jpg,raw_mri\NonDemented\31 (18).jpg
+test,Non,Non_0051.jpg,raw_mri\NonDemented\25 (38).jpg
+test,Non,Non_0052.jpg,raw_mri\NonDemented\27 (61).jpg
+test,Non,Non_0053.jpg,raw_mri\NonDemented\8 (43).jpg
+test,Non,Non_0054.jpg,raw_mri\NonDemented\25 (33).jpg
+test,Non,Non_0055.jpg,raw_mri\NonDemented\15 (95).jpg
+test,Non,Non_0056.jpg,raw_mri\NonDemented\19 (14).jpg
+test,Non,Non_0057.jpg,raw_mri\NonDemented\20 (10).jpg
+test,Non,Non_0058.jpg,raw_mri\NonDemented\31 (14).jpg
+test,Non,Non_0059.jpg,raw_mri\NonDemented\16 (69).jpg
+test,Non,Non_0060.jpg,raw_mri\NonDemented\2 (97).jpg
+test,Non,Non_0061.jpg,raw_mri\NonDemented\23 (55).jpg
+test,Non,Non_0062.jpg,raw_mri\NonDemented\31 (52).jpg
+test,Non,Non_0063.jpg,raw_mri\NonDemented\24 (57).jpg
+test,Non,Non_0064.jpg,raw_mri\NonDemented\32 (87).jpg
+test,Non,Non_0065.jpg,raw_mri\NonDemented\23 (33).jpg
+test,Non,Non_0066.jpg,raw_mri\NonDemented\28 (13).jpg
+test,Non,Non_0067.jpg,raw_mri\NonDemented\12 (49).jpg
+test,Non,Non_0068.jpg,raw_mri\NonDemented\24 (83).jpg
+test,Non,Non_0069.jpg,raw_mri\NonDemented\12 (10).jpg
+test,Non,Non_0070.jpg,raw_mri\NonDemented\4 (50).jpg
+test,Non,Non_0071.jpg,raw_mri\NonDemented\29 (26).jpg
+test,Non,Non_0072.jpg,raw_mri\NonDemented\24 (97).jpg
+test,Non,Non_0073.jpg,raw_mri\NonDemented\27 (17).jpg
+test,Non,Non_0074.jpg,raw_mri\NonDemented\17 (26).jpg
+test,Non,Non_0075.jpg,raw_mri\NonDemented\22 (84).jpg
+test,Non,Non_0076.jpg,raw_mri\NonDemented\6 (92).jpg
+test,Non,Non_0077.jpg,raw_mri\NonDemented\28 (40).jpg
+test,Non,Non_0078.jpg,raw_mri\NonDemented\25 (73).jpg
+test,Non,Non_0079.jpg,raw_mri\NonDemented\4 (94).jpg
+test,Non,Non_0080.jpg,raw_mri\NonDemented\3 (66).jpg
+test,Non,Non_0081.jpg,raw_mri\NonDemented\4 (79).jpg
+test,Non,Non_0082.jpg,raw_mri\NonDemented\20 (90).jpg
+test,Non,Non_0083.jpg,raw_mri\NonDemented\23 (23).jpg
+test,Non,Non_0084.jpg,raw_mri\NonDemented\18 (36).jpg
+test,Non,Non_0085.jpg,raw_mri\NonDemented\14 (61).jpg
+test,Non,Non_0086.jpg,raw_mri\NonDemented\24 (69).jpg
+test,Non,Non_0087.jpg,raw_mri\NonDemented\13 (94).jpg
+test,Non,Non_0088.jpg,raw_mri\NonDemented\22 (35).jpg
+test,Non,Non_0089.jpg,raw_mri\NonDemented\31 (75).jpg
+test,Non,Non_0090.jpg,raw_mri\NonDemented\23 (90).jpg
+test,Non,Non_0091.jpg,raw_mri\NonDemented\9 (95).jpg
+test,Non,Non_0092.jpg,raw_mri\NonDemented\12 (44).jpg
+test,Non,Non_0093.jpg,raw_mri\NonDemented\16 (6).jpg
+test,Non,Non_0094.jpg,raw_mri\NonDemented\24 (79).jpg
+test,Non,Non_0095.jpg,raw_mri\NonDemented\15 (61).jpg
+test,Non,Non_0096.jpg,raw_mri\NonDemented\14 (46).jpg
+test,Non,Non_0097.jpg,raw_mri\NonDemented\20 (24).jpg
+test,Non,Non_0098.jpg,raw_mri\NonDemented\31 (16).jpg
+test,Non,Non_0099.jpg,raw_mri\NonDemented\13 (40).jpg
+train,VeryMild,VeryMild_0000.jpg,raw_mri\VeryMildDemented\24 (61).jpg
+train,VeryMild,VeryMild_0001.jpg,raw_mri\VeryMildDemented\21 (26).jpg
+train,VeryMild,VeryMild_0002.jpg,raw_mri\VeryMildDemented\13 (13).jpg
+train,VeryMild,VeryMild_0003.jpg,raw_mri\VeryMildDemented\8 (16).jpg
+train,VeryMild,VeryMild_0004.jpg,raw_mri\VeryMildDemented\12 (26).jpg
+train,VeryMild,VeryMild_0005.jpg,raw_mri\VeryMildDemented\aug_0_24 (30).jpg
+train,VeryMild,VeryMild_0006.jpg,raw_mri\VeryMildDemented\aug_0_3 (47).jpg
+train,VeryMild,VeryMild_0007.jpg,raw_mri\VeryMildDemented\31 (66).jpg
+train,VeryMild,VeryMild_0008.jpg,raw_mri\VeryMildDemented\aug_0_19 (5).jpg
+train,VeryMild,VeryMild_0009.jpg,raw_mri\VeryMildDemented\aug_0_1 (25).jpg
+train,VeryMild,VeryMild_0010.jpg,raw_mri\VeryMildDemented\9 (62).jpg
+train,VeryMild,VeryMild_0011.jpg,raw_mri\VeryMildDemented\7 (41).jpg
+train,VeryMild,VeryMild_0012.jpg,raw_mri\VeryMildDemented\24 (22).jpg
+train,VeryMild,VeryMild_0013.jpg,raw_mri\VeryMildDemented\7 (51).jpg
+train,VeryMild,VeryMild_0014.jpg,raw_mri\VeryMildDemented\3 (35).jpg
+train,VeryMild,VeryMild_0015.jpg,raw_mri\VeryMildDemented\20 (37).jpg
+train,VeryMild,VeryMild_0016.jpg,raw_mri\VeryMildDemented\aug_0_17 (10).jpg
+train,VeryMild,VeryMild_0017.jpg,raw_mri\VeryMildDemented\27 (10).jpg
+train,VeryMild,VeryMild_0018.jpg,raw_mri\VeryMildDemented\aug_0_12 (38).jpg
+train,VeryMild,VeryMild_0019.jpg,raw_mri\VeryMildDemented\13 (42).jpg
+train,VeryMild,VeryMild_0020.jpg,raw_mri\VeryMildDemented\aug_0_3 (16).jpg
+train,VeryMild,VeryMild_0021.jpg,raw_mri\VeryMildDemented\21 (58).jpg
+train,VeryMild,VeryMild_0022.jpg,raw_mri\VeryMildDemented\19 (17).jpg
+train,VeryMild,VeryMild_0023.jpg,raw_mri\VeryMildDemented\aug_0_31 (19).jpg
+train,VeryMild,VeryMild_0024.jpg,raw_mri\VeryMildDemented\aug_0_11 (4).jpg
+train,VeryMild,VeryMild_0025.jpg,raw_mri\VeryMildDemented\1 (61).jpg
+train,VeryMild,VeryMild_0026.jpg,raw_mri\VeryMildDemented\29 (35).jpg
+train,VeryMild,VeryMild_0027.jpg,raw_mri\VeryMildDemented\32 (10).jpg
+train,VeryMild,VeryMild_0028.jpg,raw_mri\VeryMildDemented\17 (2).jpg
+train,VeryMild,VeryMild_0029.jpg,raw_mri\VeryMildDemented\aug_0_15 (26).jpg
+train,VeryMild,VeryMild_0030.jpg,raw_mri\VeryMildDemented\20 (17).jpg
+train,VeryMild,VeryMild_0031.jpg,raw_mri\VeryMildDemented\aug_0_2 (55).jpg
+train,VeryMild,VeryMild_0032.jpg,raw_mri\VeryMildDemented\24 (34).jpg
+train,VeryMild,VeryMild_0033.jpg,raw_mri\VeryMildDemented\aug_0_4 (65).jpg
+train,VeryMild,VeryMild_0034.jpg,raw_mri\VeryMildDemented\30 (13).jpg
+train,VeryMild,VeryMild_0035.jpg,raw_mri\VeryMildDemented\aug_0_14 (45).jpg
+train,VeryMild,VeryMild_0036.jpg,raw_mri\VeryMildDemented\8 (45).jpg
+train,VeryMild,VeryMild_0037.jpg,raw_mri\VeryMildDemented\aug_0_17 (69).jpg
+train,VeryMild,VeryMild_0038.jpg,raw_mri\VeryMildDemented\aug_0_17 (45).jpg
+train,VeryMild,VeryMild_0039.jpg,raw_mri\VeryMildDemented\aug_0_21 (2).jpg
+train,VeryMild,VeryMild_0040.jpg,raw_mri\VeryMildDemented\8 (26).jpg
+train,VeryMild,VeryMild_0041.jpg,raw_mri\VeryMildDemented\10 (6).jpg
+train,VeryMild,VeryMild_0042.jpg,raw_mri\VeryMildDemented\21 (54).jpg
+train,VeryMild,VeryMild_0043.jpg,raw_mri\VeryMildDemented\aug_0_6 (51).jpg
+train,VeryMild,VeryMild_0044.jpg,raw_mri\VeryMildDemented\15 (60).jpg
+train,VeryMild,VeryMild_0045.jpg,raw_mri\VeryMildDemented\2 (7).jpg
+train,VeryMild,VeryMild_0046.jpg,raw_mri\VeryMildDemented\4 (14).jpg
+train,VeryMild,VeryMild_0047.jpg,raw_mri\VeryMildDemented\2 (48).jpg
+train,VeryMild,VeryMild_0048.jpg,raw_mri\VeryMildDemented\aug_0_32 (36).jpg
+train,VeryMild,VeryMild_0049.jpg,raw_mri\VeryMildDemented\aug_0_22 (7).jpg
+train,VeryMild,VeryMild_0050.jpg,raw_mri\VeryMildDemented\aug_0_16 (46).jpg
+train,VeryMild,VeryMild_0051.jpg,raw_mri\VeryMildDemented\10 (55).jpg
+train,VeryMild,VeryMild_0052.jpg,raw_mri\VeryMildDemented\15 (6).jpg
+train,VeryMild,VeryMild_0053.jpg,raw_mri\VeryMildDemented\25 (67).jpg
+train,VeryMild,VeryMild_0054.jpg,raw_mri\VeryMildDemented\aug_0_5 (58).jpg
+train,VeryMild,VeryMild_0055.jpg,raw_mri\VeryMildDemented\31 (24).jpg
+train,VeryMild,VeryMild_0056.jpg,raw_mri\VeryMildDemented\aug_0_15 (34).jpg
+train,VeryMild,VeryMild_0057.jpg,raw_mri\VeryMildDemented\16 (37).jpg
+train,VeryMild,VeryMild_0058.jpg,raw_mri\VeryMildDemented\aug_0_23 (63).jpg
+train,VeryMild,VeryMild_0059.jpg,raw_mri\VeryMildDemented\3 (68).jpg
+train,VeryMild,VeryMild_0060.jpg,raw_mri\VeryMildDemented\6 (4).jpg
+train,VeryMild,VeryMild_0061.jpg,raw_mri\VeryMildDemented\aug_0_6 (43).jpg
+train,VeryMild,VeryMild_0062.jpg,raw_mri\VeryMildDemented\aug_0_1 (54).jpg
+train,VeryMild,VeryMild_0063.jpg,raw_mri\VeryMildDemented\19 (18).jpg
+train,VeryMild,VeryMild_0064.jpg,raw_mri\VeryMildDemented\aug_0_13 (53).jpg
+train,VeryMild,VeryMild_0065.jpg,raw_mri\VeryMildDemented\aug_0_18 (34).jpg
+train,VeryMild,VeryMild_0066.jpg,raw_mri\VeryMildDemented\9 (65).jpg
+train,VeryMild,VeryMild_0067.jpg,raw_mri\VeryMildDemented\17 (34).jpg
+train,VeryMild,VeryMild_0068.jpg,raw_mri\VeryMildDemented\7 (50).jpg
+train,VeryMild,VeryMild_0069.jpg,raw_mri\VeryMildDemented\20 (48).jpg
+train,VeryMild,VeryMild_0070.jpg,raw_mri\VeryMildDemented\15 (64).jpg
+train,VeryMild,VeryMild_0071.jpg,raw_mri\VeryMildDemented\aug_0_9 (3).jpg
+train,VeryMild,VeryMild_0072.jpg,raw_mri\VeryMildDemented\8 (68).jpg
+train,VeryMild,VeryMild_0073.jpg,raw_mri\VeryMildDemented\aug_0_31 (10).jpg
+train,VeryMild,VeryMild_0074.jpg,raw_mri\VeryMildDemented\6 (21).jpg
+train,VeryMild,VeryMild_0075.jpg,raw_mri\VeryMildDemented\14 (64).jpg
+train,VeryMild,VeryMild_0076.jpg,raw_mri\VeryMildDemented\6 (40).jpg
+train,VeryMild,VeryMild_0077.jpg,raw_mri\VeryMildDemented\aug_0_21 (17).jpg
+train,VeryMild,VeryMild_0078.jpg,raw_mri\VeryMildDemented\6 (65).jpg
+train,VeryMild,VeryMild_0079.jpg,raw_mri\VeryMildDemented\25 (45).jpg
+train,VeryMild,VeryMild_0080.jpg,raw_mri\VeryMildDemented\aug_0_7 (12).jpg
+train,VeryMild,VeryMild_0081.jpg,raw_mri\VeryMildDemented\aug_0_31 (29).jpg
+train,VeryMild,VeryMild_0082.jpg,raw_mri\VeryMildDemented\15 (61).jpg
+train,VeryMild,VeryMild_0083.jpg,raw_mri\VeryMildDemented\22 (42).jpg
+train,VeryMild,VeryMild_0084.jpg,raw_mri\VeryMildDemented\13 (26).jpg
+train,VeryMild,VeryMild_0085.jpg,raw_mri\VeryMildDemented\aug_0_28 (19).jpg
+train,VeryMild,VeryMild_0086.jpg,raw_mri\VeryMildDemented\14 (34).jpg
+train,VeryMild,VeryMild_0087.jpg,raw_mri\VeryMildDemented\7 (29).jpg
+train,VeryMild,VeryMild_0088.jpg,raw_mri\VeryMildDemented\aug_0_3 (38).jpg
+train,VeryMild,VeryMild_0089.jpg,raw_mri\VeryMildDemented\27 (51).jpg
+train,VeryMild,VeryMild_0090.jpg,raw_mri\VeryMildDemented\22 (9).jpg
+train,VeryMild,VeryMild_0091.jpg,raw_mri\VeryMildDemented\3 (51).jpg
+train,VeryMild,VeryMild_0092.jpg,raw_mri\VeryMildDemented\8 (37).jpg
+train,VeryMild,VeryMild_0093.jpg,raw_mri\VeryMildDemented\13 (5).jpg
+train,VeryMild,VeryMild_0094.jpg,raw_mri\VeryMildDemented\aug_0_20 (41).jpg
+train,VeryMild,VeryMild_0095.jpg,raw_mri\VeryMildDemented\13 (23).jpg
+train,VeryMild,VeryMild_0096.jpg,raw_mri\VeryMildDemented\25 (14).jpg
+train,VeryMild,VeryMild_0097.jpg,raw_mri\VeryMildDemented\aug_0_5 (9).jpg
+train,VeryMild,VeryMild_0098.jpg,raw_mri\VeryMildDemented\aug_0_15 (57).jpg
+train,VeryMild,VeryMild_0099.jpg,raw_mri\VeryMildDemented\28 (24).jpg
+train,VeryMild,VeryMild_0100.jpg,raw_mri\VeryMildDemented\14 (70).jpg
+train,VeryMild,VeryMild_0101.jpg,raw_mri\VeryMildDemented\14 (40).jpg
+train,VeryMild,VeryMild_0102.jpg,raw_mri\VeryMildDemented\aug_0_24 (36).jpg
+train,VeryMild,VeryMild_0103.jpg,raw_mri\VeryMildDemented\6 (41).jpg
+train,VeryMild,VeryMild_0104.jpg,raw_mri\VeryMildDemented\9 (33).jpg
+train,VeryMild,VeryMild_0105.jpg,raw_mri\VeryMildDemented\16 (69).jpg
+train,VeryMild,VeryMild_0106.jpg,raw_mri\VeryMildDemented\10 (38).jpg
+train,VeryMild,VeryMild_0107.jpg,raw_mri\VeryMildDemented\31 (46).jpg
+train,VeryMild,VeryMild_0108.jpg,raw_mri\VeryMildDemented\7 (54).jpg
+train,VeryMild,VeryMild_0109.jpg,raw_mri\VeryMildDemented\18 (17).jpg
+train,VeryMild,VeryMild_0110.jpg,raw_mri\VeryMildDemented\7 (52).jpg
+train,VeryMild,VeryMild_0111.jpg,raw_mri\VeryMildDemented\31 (70).jpg
+train,VeryMild,VeryMild_0112.jpg,raw_mri\VeryMildDemented\21 (42).jpg
+train,VeryMild,VeryMild_0113.jpg,raw_mri\VeryMildDemented\17 (40).jpg
+train,VeryMild,VeryMild_0114.jpg,raw_mri\VeryMildDemented\aug_0_20 (10).jpg
+train,VeryMild,VeryMild_0115.jpg,raw_mri\VeryMildDemented\9 (42).jpg
+train,VeryMild,VeryMild_0116.jpg,raw_mri\VeryMildDemented\18 (8).jpg
+train,VeryMild,VeryMild_0117.jpg,raw_mri\VeryMildDemented\21 (39).jpg
+train,VeryMild,VeryMild_0118.jpg,raw_mri\VeryMildDemented\23 (35).jpg
+train,VeryMild,VeryMild_0119.jpg,raw_mri\VeryMildDemented\aug_0_15 (53).jpg
+train,VeryMild,VeryMild_0120.jpg,raw_mri\VeryMildDemented\3 (38).jpg
+train,VeryMild,VeryMild_0121.jpg,raw_mri\VeryMildDemented\31 (44).jpg
+train,VeryMild,VeryMild_0122.jpg,raw_mri\VeryMildDemented\aug_0_24 (15).jpg
+train,VeryMild,VeryMild_0123.jpg,raw_mri\VeryMildDemented\aug_0_1 (34).jpg
+train,VeryMild,VeryMild_0124.jpg,raw_mri\VeryMildDemented\22 (15).jpg
+train,VeryMild,VeryMild_0125.jpg,raw_mri\VeryMildDemented\31 (49).jpg
+train,VeryMild,VeryMild_0126.jpg,raw_mri\VeryMildDemented\16 (9).jpg
+train,VeryMild,VeryMild_0127.jpg,raw_mri\VeryMildDemented\7 (23).jpg
+train,VeryMild,VeryMild_0128.jpg,raw_mri\VeryMildDemented\aug_0_12 (34).jpg
+train,VeryMild,VeryMild_0129.jpg,raw_mri\VeryMildDemented\11 (33).jpg
+train,VeryMild,VeryMild_0130.jpg,raw_mri\VeryMildDemented\16 (54).jpg
+train,VeryMild,VeryMild_0131.jpg,raw_mri\VeryMildDemented\24 (8).jpg
+train,VeryMild,VeryMild_0132.jpg,raw_mri\VeryMildDemented\18 (30).jpg
+train,VeryMild,VeryMild_0133.jpg,raw_mri\VeryMildDemented\17 (55).jpg
+train,VeryMild,VeryMild_0134.jpg,raw_mri\VeryMildDemented\18 (15).jpg
+train,VeryMild,VeryMild_0135.jpg,raw_mri\VeryMildDemented\14 (2).jpg
+train,VeryMild,VeryMild_0136.jpg,raw_mri\VeryMildDemented\22 (56).jpg
+train,VeryMild,VeryMild_0137.jpg,raw_mri\VeryMildDemented\aug_0_6 (60).jpg
+train,VeryMild,VeryMild_0138.jpg,raw_mri\VeryMildDemented\15 (48).jpg
+train,VeryMild,VeryMild_0139.jpg,raw_mri\VeryMildDemented\5 (38).jpg
+train,VeryMild,VeryMild_0140.jpg,raw_mri\VeryMildDemented\13 (49).jpg
+train,VeryMild,VeryMild_0141.jpg,raw_mri\VeryMildDemented\15 (37).jpg
+train,VeryMild,VeryMild_0142.jpg,raw_mri\VeryMildDemented\2 (30).jpg
+train,VeryMild,VeryMild_0143.jpg,raw_mri\VeryMildDemented\7 (70).jpg
+train,VeryMild,VeryMild_0144.jpg,raw_mri\VeryMildDemented\aug_0_6 (52).jpg
+train,VeryMild,VeryMild_0145.jpg,raw_mri\VeryMildDemented\31 (58).jpg
+train,VeryMild,VeryMild_0146.jpg,raw_mri\VeryMildDemented\2 (44).jpg
+train,VeryMild,VeryMild_0147.jpg,raw_mri\VeryMildDemented\17 (36).jpg
+train,VeryMild,VeryMild_0148.jpg,raw_mri\VeryMildDemented\20 (14).jpg
+train,VeryMild,VeryMild_0149.jpg,raw_mri\VeryMildDemented\aug_0_32 (14).jpg
+train,VeryMild,VeryMild_0150.jpg,raw_mri\VeryMildDemented\aug_0_15 (29).jpg
+train,VeryMild,VeryMild_0151.jpg,raw_mri\VeryMildDemented\3 (69).jpg
+train,VeryMild,VeryMild_0152.jpg,raw_mri\VeryMildDemented\aug_0_21 (8).jpg
+train,VeryMild,VeryMild_0153.jpg,raw_mri\VeryMildDemented\aug_0_3 (53).jpg
+train,VeryMild,VeryMild_0154.jpg,raw_mri\VeryMildDemented\24 (53).jpg
+train,VeryMild,VeryMild_0155.jpg,raw_mri\VeryMildDemented\28 (10).jpg
+train,VeryMild,VeryMild_0156.jpg,raw_mri\VeryMildDemented\28 (50).jpg
+train,VeryMild,VeryMild_0157.jpg,raw_mri\VeryMildDemented\15 (8).jpg
+train,VeryMild,VeryMild_0158.jpg,raw_mri\VeryMildDemented\aug_0_21 (50).jpg
+train,VeryMild,VeryMild_0159.jpg,raw_mri\VeryMildDemented\30 (43).jpg
+train,VeryMild,VeryMild_0160.jpg,raw_mri\VeryMildDemented\31 (67).jpg
+train,VeryMild,VeryMild_0161.jpg,raw_mri\VeryMildDemented\4 (59).jpg
+train,VeryMild,VeryMild_0162.jpg,raw_mri\VeryMildDemented\10 (52).jpg
+train,VeryMild,VeryMild_0163.jpg,raw_mri\VeryMildDemented\11 (66).jpg
+train,VeryMild,VeryMild_0164.jpg,raw_mri\VeryMildDemented\2 (9).jpg
+train,VeryMild,VeryMild_0165.jpg,raw_mri\VeryMildDemented\16 (36).jpg
+train,VeryMild,VeryMild_0166.jpg,raw_mri\VeryMildDemented\32 (68).jpg
+train,VeryMild,VeryMild_0167.jpg,raw_mri\VeryMildDemented\5 (26).jpg
+train,VeryMild,VeryMild_0168.jpg,raw_mri\VeryMildDemented\29 (31).jpg
+train,VeryMild,VeryMild_0169.jpg,raw_mri\VeryMildDemented\aug_0_3 (6).jpg
+train,VeryMild,VeryMild_0170.jpg,raw_mri\VeryMildDemented\aug_0_4 (34).jpg
+train,VeryMild,VeryMild_0171.jpg,raw_mri\VeryMildDemented\23 (70).jpg
+train,VeryMild,VeryMild_0172.jpg,raw_mri\VeryMildDemented\29 (58).jpg
+train,VeryMild,VeryMild_0173.jpg,raw_mri\VeryMildDemented\28 (6).jpg
+train,VeryMild,VeryMild_0174.jpg,raw_mri\VeryMildDemented\22 (63).jpg
+train,VeryMild,VeryMild_0175.jpg,raw_mri\VeryMildDemented\17 (51).jpg
+train,VeryMild,VeryMild_0176.jpg,raw_mri\VeryMildDemented\32 (63).jpg
+train,VeryMild,VeryMild_0177.jpg,raw_mri\VeryMildDemented\20 (62).jpg
+train,VeryMild,VeryMild_0178.jpg,raw_mri\VeryMildDemented\8 (22).jpg
+train,VeryMild,VeryMild_0179.jpg,raw_mri\VeryMildDemented\26 (2).jpg
+train,VeryMild,VeryMild_0180.jpg,raw_mri\VeryMildDemented\10.jpg
+train,VeryMild,VeryMild_0181.jpg,raw_mri\VeryMildDemented\aug_0_9 (57).jpg
+train,VeryMild,VeryMild_0182.jpg,raw_mri\VeryMildDemented\aug_0_22 (20).jpg
+train,VeryMild,VeryMild_0183.jpg,raw_mri\VeryMildDemented\aug_0_31 (34).jpg
+train,VeryMild,VeryMild_0184.jpg,raw_mri\VeryMildDemented\aug_0_19 (12).jpg
+train,VeryMild,VeryMild_0185.jpg,raw_mri\VeryMildDemented\8 (42).jpg
+train,VeryMild,VeryMild_0186.jpg,raw_mri\VeryMildDemented\25 (34).jpg
+train,VeryMild,VeryMild_0187.jpg,raw_mri\VeryMildDemented\29 (51).jpg
+train,VeryMild,VeryMild_0188.jpg,raw_mri\VeryMildDemented\aug_0_2 (48).jpg
+train,VeryMild,VeryMild_0189.jpg,raw_mri\VeryMildDemented\26 (35).jpg
+train,VeryMild,VeryMild_0190.jpg,raw_mri\VeryMildDemented\aug_0_3 (34).jpg
+train,VeryMild,VeryMild_0191.jpg,raw_mri\VeryMildDemented\5 (49).jpg
+train,VeryMild,VeryMild_0192.jpg,raw_mri\VeryMildDemented\aug_0_6 (13).jpg
+train,VeryMild,VeryMild_0193.jpg,raw_mri\VeryMildDemented\4 (63).jpg
+train,VeryMild,VeryMild_0194.jpg,raw_mri\VeryMildDemented\aug_0_10 (37).jpg
+train,VeryMild,VeryMild_0195.jpg,raw_mri\VeryMildDemented\aug_0_16 (66).jpg
+train,VeryMild,VeryMild_0196.jpg,raw_mri\VeryMildDemented\aug_0_7 (41).jpg
+train,VeryMild,VeryMild_0197.jpg,raw_mri\VeryMildDemented\8 (70).jpg
+train,VeryMild,VeryMild_0198.jpg,raw_mri\VeryMildDemented\aug_0_20 (15).jpg
+train,VeryMild,VeryMild_0199.jpg,raw_mri\VeryMildDemented\13 (50).jpg
+train,VeryMild,VeryMild_0200.jpg,raw_mri\VeryMildDemented\21 (34).jpg
+train,VeryMild,VeryMild_0201.jpg,raw_mri\VeryMildDemented\10 (62).jpg
+train,VeryMild,VeryMild_0202.jpg,raw_mri\VeryMildDemented\24 (7).jpg
+train,VeryMild,VeryMild_0203.jpg,raw_mri\VeryMildDemented\24 (43).jpg
+train,VeryMild,VeryMild_0204.jpg,raw_mri\VeryMildDemented\6 (39).jpg
+train,VeryMild,VeryMild_0205.jpg,raw_mri\VeryMildDemented\aug_0_26 (34).jpg
+train,VeryMild,VeryMild_0206.jpg,raw_mri\VeryMildDemented\6 (50).jpg
+train,VeryMild,VeryMild_0207.jpg,raw_mri\VeryMildDemented\25 (42).jpg
+train,VeryMild,VeryMild_0208.jpg,raw_mri\VeryMildDemented\25 (8).jpg
+train,VeryMild,VeryMild_0209.jpg,raw_mri\VeryMildDemented\16 (17).jpg
+train,VeryMild,VeryMild_0210.jpg,raw_mri\VeryMildDemented\13 (61).jpg
+train,VeryMild,VeryMild_0211.jpg,raw_mri\VeryMildDemented\aug_0_15 (55).jpg
+train,VeryMild,VeryMild_0212.jpg,raw_mri\VeryMildDemented\aug_0_32 (29).jpg
+train,VeryMild,VeryMild_0213.jpg,raw_mri\VeryMildDemented\14 (22).jpg
+train,VeryMild,VeryMild_0214.jpg,raw_mri\VeryMildDemented\aug_0_3 (36).jpg
+train,VeryMild,VeryMild_0215.jpg,raw_mri\VeryMildDemented\5 (36).jpg
+train,VeryMild,VeryMild_0216.jpg,raw_mri\VeryMildDemented\25 (13).jpg
+train,VeryMild,VeryMild_0217.jpg,raw_mri\VeryMildDemented\29 (41).jpg
+train,VeryMild,VeryMild_0218.jpg,raw_mri\VeryMildDemented\5 (12).jpg
+train,VeryMild,VeryMild_0219.jpg,raw_mri\VeryMildDemented\aug_0_6 (67).jpg
+train,VeryMild,VeryMild_0220.jpg,raw_mri\VeryMildDemented\19 (7).jpg
+train,VeryMild,VeryMild_0221.jpg,raw_mri\VeryMildDemented\21 (25).jpg
+train,VeryMild,VeryMild_0222.jpg,raw_mri\VeryMildDemented\12 (31).jpg
+train,VeryMild,VeryMild_0223.jpg,raw_mri\VeryMildDemented\7 (13).jpg
+train,VeryMild,VeryMild_0224.jpg,raw_mri\VeryMildDemented\aug_0_11 (62).jpg
+train,VeryMild,VeryMild_0225.jpg,raw_mri\VeryMildDemented\12 (10).jpg
+train,VeryMild,VeryMild_0226.jpg,raw_mri\VeryMildDemented\aug_0_13 (54).jpg
+train,VeryMild,VeryMild_0227.jpg,raw_mri\VeryMildDemented\3 (36).jpg
+train,VeryMild,VeryMild_0228.jpg,raw_mri\VeryMildDemented\16 (50).jpg
+train,VeryMild,VeryMild_0229.jpg,raw_mri\VeryMildDemented\aug_0_17 (58).jpg
+train,VeryMild,VeryMild_0230.jpg,raw_mri\VeryMildDemented\aug_0_32 (50).jpg
+train,VeryMild,VeryMild_0231.jpg,raw_mri\VeryMildDemented\17 (11).jpg
+train,VeryMild,VeryMild_0232.jpg,raw_mri\VeryMildDemented\22 (33).jpg
+train,VeryMild,VeryMild_0233.jpg,raw_mri\VeryMildDemented\15 (31).jpg
+train,VeryMild,VeryMild_0234.jpg,raw_mri\VeryMildDemented\11 (43).jpg
+train,VeryMild,VeryMild_0235.jpg,raw_mri\VeryMildDemented\22 (58).jpg
+train,VeryMild,VeryMild_0236.jpg,raw_mri\VeryMildDemented\9 (3).jpg
+train,VeryMild,VeryMild_0237.jpg,raw_mri\VeryMildDemented\25 (16).jpg
+train,VeryMild,VeryMild_0238.jpg,raw_mri\VeryMildDemented\6 (12).jpg
+train,VeryMild,VeryMild_0239.jpg,raw_mri\VeryMildDemented\26.jpg
+train,VeryMild,VeryMild_0240.jpg,raw_mri\VeryMildDemented\aug_0_30 (28).jpg
+train,VeryMild,VeryMild_0241.jpg,raw_mri\VeryMildDemented\14 (58).jpg
+train,VeryMild,VeryMild_0242.jpg,raw_mri\VeryMildDemented\27 (58).jpg
+train,VeryMild,VeryMild_0243.jpg,raw_mri\VeryMildDemented\8 (25).jpg
+train,VeryMild,VeryMild_0244.jpg,raw_mri\VeryMildDemented\aug_0_11 (2).jpg
+train,VeryMild,VeryMild_0245.jpg,raw_mri\VeryMildDemented\aug_0_7 (6).jpg
+train,VeryMild,VeryMild_0246.jpg,raw_mri\VeryMildDemented\9 (54).jpg
+train,VeryMild,VeryMild_0247.jpg,raw_mri\VeryMildDemented\9 (44).jpg
+train,VeryMild,VeryMild_0248.jpg,raw_mri\VeryMildDemented\18 (14).jpg
+train,VeryMild,VeryMild_0249.jpg,raw_mri\VeryMildDemented\aug_0_12 (62).jpg
+train,VeryMild,VeryMild_0250.jpg,raw_mri\VeryMildDemented\aug_0_26 (35).jpg
+train,VeryMild,VeryMild_0251.jpg,raw_mri\VeryMildDemented\13 (37).jpg
+train,VeryMild,VeryMild_0252.jpg,raw_mri\VeryMildDemented\aug_0_4 (10).jpg
+train,VeryMild,VeryMild_0253.jpg,raw_mri\VeryMildDemented\aug_0_27 (68).jpg
+train,VeryMild,VeryMild_0254.jpg,raw_mri\VeryMildDemented\3 (58).jpg
+train,VeryMild,VeryMild_0255.jpg,raw_mri\VeryMildDemented\12 (67).jpg
+train,VeryMild,VeryMild_0256.jpg,raw_mri\VeryMildDemented\9 (36).jpg
+train,VeryMild,VeryMild_0257.jpg,raw_mri\VeryMildDemented\18 (53).jpg
+train,VeryMild,VeryMild_0258.jpg,raw_mri\VeryMildDemented\aug_0_28 (45).jpg
+train,VeryMild,VeryMild_0259.jpg,raw_mri\VeryMildDemented\22 (38).jpg
+train,VeryMild,VeryMild_0260.jpg,raw_mri\VeryMildDemented\26 (40).jpg
+train,VeryMild,VeryMild_0261.jpg,raw_mri\VeryMildDemented\26 (55).jpg
+train,VeryMild,VeryMild_0262.jpg,raw_mri\VeryMildDemented\1 (42).jpg
+train,VeryMild,VeryMild_0263.jpg,raw_mri\VeryMildDemented\32 (35).jpg
+train,VeryMild,VeryMild_0264.jpg,raw_mri\VeryMildDemented\aug_0_6 (8).jpg
+train,VeryMild,VeryMild_0265.jpg,raw_mri\VeryMildDemented\10 (29).jpg
+train,VeryMild,VeryMild_0266.jpg,raw_mri\VeryMildDemented\10 (64).jpg
+train,VeryMild,VeryMild_0267.jpg,raw_mri\VeryMildDemented\9 (48).jpg
+train,VeryMild,VeryMild_0268.jpg,raw_mri\VeryMildDemented\5 (19).jpg
+train,VeryMild,VeryMild_0269.jpg,raw_mri\VeryMildDemented\aug_0_24 (3).jpg
+train,VeryMild,VeryMild_0270.jpg,raw_mri\VeryMildDemented\28 (23).jpg
+train,VeryMild,VeryMild_0271.jpg,raw_mri\VeryMildDemented\16 (19).jpg
+train,VeryMild,VeryMild_0272.jpg,raw_mri\VeryMildDemented\29 (45).jpg
+train,VeryMild,VeryMild_0273.jpg,raw_mri\VeryMildDemented\14 (12).jpg
+train,VeryMild,VeryMild_0274.jpg,raw_mri\VeryMildDemented\aug_0_15 (66).jpg
+train,VeryMild,VeryMild_0275.jpg,raw_mri\VeryMildDemented\24 (40).jpg
+train,VeryMild,VeryMild_0276.jpg,raw_mri\VeryMildDemented\1 (39).jpg
+train,VeryMild,VeryMild_0277.jpg,raw_mri\VeryMildDemented\30 (36).jpg
+train,VeryMild,VeryMild_0278.jpg,raw_mri\VeryMildDemented\15 (53).jpg
+train,VeryMild,VeryMild_0279.jpg,raw_mri\VeryMildDemented\aug_0_21 (26).jpg
+train,VeryMild,VeryMild_0280.jpg,raw_mri\VeryMildDemented\aug_0_1 (4).jpg
+train,VeryMild,VeryMild_0281.jpg,raw_mri\VeryMildDemented\10 (14).jpg
+train,VeryMild,VeryMild_0282.jpg,raw_mri\VeryMildDemented\aug_0_12 (2).jpg
+train,VeryMild,VeryMild_0283.jpg,raw_mri\VeryMildDemented\aug_0_19 (29).jpg
+train,VeryMild,VeryMild_0284.jpg,raw_mri\VeryMildDemented\aug_0_23 (35).jpg
+train,VeryMild,VeryMild_0285.jpg,raw_mri\VeryMildDemented\18 (34).jpg
+train,VeryMild,VeryMild_0286.jpg,raw_mri\VeryMildDemented\aug_0_13 (69).jpg
+train,VeryMild,VeryMild_0287.jpg,raw_mri\VeryMildDemented\17 (3).jpg
+train,VeryMild,VeryMild_0288.jpg,raw_mri\VeryMildDemented\aug_0_5 (37).jpg
+train,VeryMild,VeryMild_0289.jpg,raw_mri\VeryMildDemented\aug_0_11 (42).jpg
+train,VeryMild,VeryMild_0290.jpg,raw_mri\VeryMildDemented\aug_0_14 (51).jpg
+train,VeryMild,VeryMild_0291.jpg,raw_mri\VeryMildDemented\23 (32).jpg
+train,VeryMild,VeryMild_0292.jpg,raw_mri\VeryMildDemented\aug_0_1 (47).jpg
+train,VeryMild,VeryMild_0293.jpg,raw_mri\VeryMildDemented\25 (39).jpg
+train,VeryMild,VeryMild_0294.jpg,raw_mri\VeryMildDemented\31 (48).jpg
+train,VeryMild,VeryMild_0295.jpg,raw_mri\VeryMildDemented\aug_0_16 (36).jpg
+train,VeryMild,VeryMild_0296.jpg,raw_mri\VeryMildDemented\27 (45).jpg
+train,VeryMild,VeryMild_0297.jpg,raw_mri\VeryMildDemented\21 (14).jpg
+train,VeryMild,VeryMild_0298.jpg,raw_mri\VeryMildDemented\aug_0_3 (67).jpg
+train,VeryMild,VeryMild_0299.jpg,raw_mri\VeryMildDemented\aug_0_7 (42).jpg
+test,VeryMild,VeryMild_0000.jpg,raw_mri\VeryMildDemented\24 (6).jpg
+test,VeryMild,VeryMild_0001.jpg,raw_mri\VeryMildDemented\aug_0_23 (49).jpg
+test,VeryMild,VeryMild_0002.jpg,raw_mri\VeryMildDemented\15 (50).jpg
+test,VeryMild,VeryMild_0003.jpg,raw_mri\VeryMildDemented\23 (65).jpg
+test,VeryMild,VeryMild_0004.jpg,raw_mri\VeryMildDemented\13 (35).jpg
+test,VeryMild,VeryMild_0005.jpg,raw_mri\VeryMildDemented\aug_0_22 (70).jpg
+test,VeryMild,VeryMild_0006.jpg,raw_mri\VeryMildDemented\28 (45).jpg
+test,VeryMild,VeryMild_0007.jpg,raw_mri\VeryMildDemented\28 (5).jpg
+test,VeryMild,VeryMild_0008.jpg,raw_mri\VeryMildDemented\32 (33).jpg
+test,VeryMild,VeryMild_0009.jpg,raw_mri\VeryMildDemented\aug_0_1 (6).jpg
+test,VeryMild,VeryMild_0010.jpg,raw_mri\VeryMildDemented\7 (18).jpg
+test,VeryMild,VeryMild_0011.jpg,raw_mri\VeryMildDemented\27 (48).jpg
+test,VeryMild,VeryMild_0012.jpg,raw_mri\VeryMildDemented\7 (37).jpg
+test,VeryMild,VeryMild_0013.jpg,raw_mri\VeryMildDemented\1 (44).jpg
+test,VeryMild,VeryMild_0014.jpg,raw_mri\VeryMildDemented\11 (69).jpg
+test,VeryMild,VeryMild_0015.jpg,raw_mri\VeryMildDemented\19 (24).jpg
+test,VeryMild,VeryMild_0016.jpg,raw_mri\VeryMildDemented\aug_0_28 (4).jpg
+test,VeryMild,VeryMild_0017.jpg,raw_mri\VeryMildDemented\8 (35).jpg
+test,VeryMild,VeryMild_0018.jpg,raw_mri\VeryMildDemented\aug_0_15 (16).jpg
+test,VeryMild,VeryMild_0019.jpg,raw_mri\VeryMildDemented\7 (5).jpg
+test,VeryMild,VeryMild_0020.jpg,raw_mri\VeryMildDemented\aug_0_15 (15).jpg
+test,VeryMild,VeryMild_0021.jpg,raw_mri\VeryMildDemented\aug_0_9 (23).jpg
+test,VeryMild,VeryMild_0022.jpg,raw_mri\VeryMildDemented\aug_0_10 (3).jpg
+test,VeryMild,VeryMild_0023.jpg,raw_mri\VeryMildDemented\25 (9).jpg
+test,VeryMild,VeryMild_0024.jpg,raw_mri\VeryMildDemented\aug_0_27 (9).jpg
+test,VeryMild,VeryMild_0025.jpg,raw_mri\VeryMildDemented\aug_0_1 (9).jpg
+test,VeryMild,VeryMild_0026.jpg,raw_mri\VeryMildDemented\30 (2).jpg
+test,VeryMild,VeryMild_0027.jpg,raw_mri\VeryMildDemented\10 (69).jpg
+test,VeryMild,VeryMild_0028.jpg,raw_mri\VeryMildDemented\12 (29).jpg
+test,VeryMild,VeryMild_0029.jpg,raw_mri\VeryMildDemented\12 (55).jpg
+test,VeryMild,VeryMild_0030.jpg,raw_mri\VeryMildDemented\7 (45).jpg
+test,VeryMild,VeryMild_0031.jpg,raw_mri\VeryMildDemented\21 (51).jpg
+test,VeryMild,VeryMild_0032.jpg,raw_mri\VeryMildDemented\aug_0_17 (24).jpg
+test,VeryMild,VeryMild_0033.jpg,raw_mri\VeryMildDemented\3 (13).jpg
+test,VeryMild,VeryMild_0034.jpg,raw_mri\VeryMildDemented\14 (47).jpg
+test,VeryMild,VeryMild_0035.jpg,raw_mri\VeryMildDemented\aug_0_15 (24).jpg
+test,VeryMild,VeryMild_0036.jpg,raw_mri\VeryMildDemented\aug_0_6 (21).jpg
+test,VeryMild,VeryMild_0037.jpg,raw_mri\VeryMildDemented\aug_0_26 (30).jpg
+test,VeryMild,VeryMild_0038.jpg,raw_mri\VeryMildDemented\aug_0_22 (53).jpg
+test,VeryMild,VeryMild_0039.jpg,raw_mri\VeryMildDemented\31 (69).jpg
+test,VeryMild,VeryMild_0040.jpg,raw_mri\VeryMildDemented\11.jpg
+test,VeryMild,VeryMild_0041.jpg,raw_mri\VeryMildDemented\31 (36).jpg
+test,VeryMild,VeryMild_0042.jpg,raw_mri\VeryMildDemented\aug_0_13 (34).jpg
+test,VeryMild,VeryMild_0043.jpg,raw_mri\VeryMildDemented\15 (28).jpg
+test,VeryMild,VeryMild_0044.jpg,raw_mri\VeryMildDemented\31 (11).jpg
+test,VeryMild,VeryMild_0045.jpg,raw_mri\VeryMildDemented\19 (56).jpg
+test,VeryMild,VeryMild_0046.jpg,raw_mri\VeryMildDemented\aug_0_10.jpg
+test,VeryMild,VeryMild_0047.jpg,raw_mri\VeryMildDemented\1 (68).jpg
+test,VeryMild,VeryMild_0048.jpg,raw_mri\VeryMildDemented\aug_0_18 (20).jpg
+test,VeryMild,VeryMild_0049.jpg,raw_mri\VeryMildDemented\aug_0_28 (35).jpg
+test,VeryMild,VeryMild_0050.jpg,raw_mri\VeryMildDemented\23 (63).jpg
+test,VeryMild,VeryMild_0051.jpg,raw_mri\VeryMildDemented\6 (27).jpg
+test,VeryMild,VeryMild_0052.jpg,raw_mri\VeryMildDemented\12 (4).jpg
+test,VeryMild,VeryMild_0053.jpg,raw_mri\VeryMildDemented\20 (65).jpg
+test,VeryMild,VeryMild_0054.jpg,raw_mri\VeryMildDemented\31 (64).jpg
+test,VeryMild,VeryMild_0055.jpg,raw_mri\VeryMildDemented\31 (8).jpg
+test,VeryMild,VeryMild_0056.jpg,raw_mri\VeryMildDemented\22 (64).jpg
+test,VeryMild,VeryMild_0057.jpg,raw_mri\VeryMildDemented\18 (7).jpg
+test,VeryMild,VeryMild_0058.jpg,raw_mri\VeryMildDemented\29 (63).jpg
+test,VeryMild,VeryMild_0059.jpg,raw_mri\VeryMildDemented\17 (50).jpg
+test,VeryMild,VeryMild_0060.jpg,raw_mri\VeryMildDemented\13 (24).jpg
+test,VeryMild,VeryMild_0061.jpg,raw_mri\VeryMildDemented\25 (41).jpg
+test,VeryMild,VeryMild_0062.jpg,raw_mri\VeryMildDemented\31 (56).jpg
+test,VeryMild,VeryMild_0063.jpg,raw_mri\VeryMildDemented\25 (11).jpg
+test,VeryMild,VeryMild_0064.jpg,raw_mri\VeryMildDemented\3 (70).jpg
+test,VeryMild,VeryMild_0065.jpg,raw_mri\VeryMildDemented\aug_0_18 (66).jpg
+test,VeryMild,VeryMild_0066.jpg,raw_mri\VeryMildDemented\29 (32).jpg
+test,VeryMild,VeryMild_0067.jpg,raw_mri\VeryMildDemented\16 (41).jpg
+test,VeryMild,VeryMild_0068.jpg,raw_mri\VeryMildDemented\aug_0_17 (70).jpg
+test,VeryMild,VeryMild_0069.jpg,raw_mri\VeryMildDemented\25 (21).jpg
+test,VeryMild,VeryMild_0070.jpg,raw_mri\VeryMildDemented\aug_0_3 (60).jpg
+test,VeryMild,VeryMild_0071.jpg,raw_mri\VeryMildDemented\aug_0_10 (69).jpg
+test,VeryMild,VeryMild_0072.jpg,raw_mri\VeryMildDemented\aug_0_11 (6).jpg
+test,VeryMild,VeryMild_0073.jpg,raw_mri\VeryMildDemented\19 (51).jpg
+test,VeryMild,VeryMild_0074.jpg,raw_mri\VeryMildDemented\1 (17).jpg
+test,VeryMild,VeryMild_0075.jpg,raw_mri\VeryMildDemented\aug_0_27 (69).jpg
+test,VeryMild,VeryMild_0076.jpg,raw_mri\VeryMildDemented\aug_0_26 (60).jpg
+test,VeryMild,VeryMild_0077.jpg,raw_mri\VeryMildDemented\13 (48).jpg
+test,VeryMild,VeryMild_0078.jpg,raw_mri\VeryMildDemented\8 (13).jpg
+test,VeryMild,VeryMild_0079.jpg,raw_mri\VeryMildDemented\5 (8).jpg
+test,VeryMild,VeryMild_0080.jpg,raw_mri\VeryMildDemented\aug_0_28 (43).jpg
+test,VeryMild,VeryMild_0081.jpg,raw_mri\VeryMildDemented\5 (48).jpg
+test,VeryMild,VeryMild_0082.jpg,raw_mri\VeryMildDemented\8 (61).jpg
+test,VeryMild,VeryMild_0083.jpg,raw_mri\VeryMildDemented\aug_0_30 (42).jpg
+test,VeryMild,VeryMild_0084.jpg,raw_mri\VeryMildDemented\aug_0_1 (56).jpg
+test,VeryMild,VeryMild_0085.jpg,raw_mri\VeryMildDemented\32 (5).jpg
+test,VeryMild,VeryMild_0086.jpg,raw_mri\VeryMildDemented\28 (31).jpg
+test,VeryMild,VeryMild_0087.jpg,raw_mri\VeryMildDemented\aug_0_19 (55).jpg
+test,VeryMild,VeryMild_0088.jpg,raw_mri\VeryMildDemented\26 (33).jpg
+test,VeryMild,VeryMild_0089.jpg,raw_mri\VeryMildDemented\23 (41).jpg
+test,VeryMild,VeryMild_0090.jpg,raw_mri\VeryMildDemented\7 (20).jpg
+test,VeryMild,VeryMild_0091.jpg,raw_mri\VeryMildDemented\20 (58).jpg
+test,VeryMild,VeryMild_0092.jpg,raw_mri\VeryMildDemented\aug_0_22 (42).jpg
+test,VeryMild,VeryMild_0093.jpg,raw_mri\VeryMildDemented\3 (10).jpg
+test,VeryMild,VeryMild_0094.jpg,raw_mri\VeryMildDemented\1 (8).jpg
+test,VeryMild,VeryMild_0095.jpg,raw_mri\VeryMildDemented\21 (2).jpg
+test,VeryMild,VeryMild_0096.jpg,raw_mri\VeryMildDemented\11 (41).jpg
+test,VeryMild,VeryMild_0097.jpg,raw_mri\VeryMildDemented\24 (47).jpg
+test,VeryMild,VeryMild_0098.jpg,raw_mri\VeryMildDemented\aug_0_22 (11).jpg
+test,VeryMild,VeryMild_0099.jpg,raw_mri\VeryMildDemented\aug_0_17 (55).jpg
